@@ -3,1941 +3,3264 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ABR Haircare | Premium Haircare Store</title>
+<meta name="description" content="ABR Haircare - Premium haircare products for every hair type and concern.">
+<title>ABR Haircare | Your Hair, Our Care</title>
 
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
 
+<!-- Font Awesome -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
+<!-- jQuery -->
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
 <style>
-:root{
---green:#345b42;
---dark:#203b29;
---cream:#f8f6f0;
---gold:#c4a477;
---white:#fff;
---gray:#777;
---border:#e8e8e0;
---pink:#f4e8e5;
+/* =========================================================
+   ABR HAIRCARE
+   COMPLETE HAIRCARE E-COMMERCE WEBSITE
+   ========================================================= */
+
+/* -------------------- ROOT -------------------- */
+
+:root {
+    --primary: #385c43;
+    --primary-dark: #233e2c;
+    --primary-light: #e8f0e8;
+    --secondary: #c5a47e;
+    --cream: #f8f6f0;
+    --white: #ffffff;
+    --black: #202720;
+    --gray: #777d75;
+    --light-gray: #eeeeea;
+    --border: #e6e7df;
+    --pink: #f4e8e5;
+    --shadow: 0 10px 35px rgba(35,62,44,0.08);
+    --radius: 15px;
 }
 
-*{margin:0;padding:0;box-sizing:border-box}
+/* -------------------- RESET -------------------- */
 
-html{scroll-behavior:smooth}
-
-body{
-font-family:'DM Sans',sans-serif;
-color:#26352a;
-background:white;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-a{text-decoration:none;color:inherit}
-
-button{font-family:inherit;cursor:pointer}
-
-img{display:block;max-width:100%}
-
-.container{width:90%;max-width:1250px;margin:auto}
-
-.section{padding:80px 0}
-
-.heading{text-align:center;margin-bottom:40px}
-
-.heading span{
-color:var(--gold);
-font-size:12px;
-letter-spacing:3px;
-font-weight:700;
+html {
+    scroll-behavior: smooth;
 }
 
-.heading h2{
-font-family:'Playfair Display',serif;
-font-size:39px;
-margin:10px 0;
-color:var(--dark);
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--black);
+    background: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
 }
 
-.heading p{font-size:13px;color:var(--gray)}
-
-.announcement{
-background:var(--dark);
-color:white;
-padding:10px;
-text-align:center;
-font-size:11px;
-letter-spacing:1px;
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
 }
 
-header{
-position:sticky;
-top:0;
-z-index:1000;
-background:white;
-box-shadow:0 3px 20px #0000000b;
+button {
+    cursor: pointer;
 }
 
-.navbar{
-height:85px;
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:20px;
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
-.logo{
-display:flex;
-align-items:center;
-gap:10px;
+img {
+    max-width: 100%;
+    display: block;
 }
 
-.logo-circle{
-height:49px;
-width:49px;
-background:var(--green);
-border:2px solid var(--gold);
-border-radius:50%;
-display:flex;
-align-items:center;
-justify-content:center;
-color:white;
-font-family:'Playfair Display',serif;
-font-size:17px;
-font-weight:bold;
+ul {
+    list-style: none;
 }
 
-.logo h1{
-font-family:'Playfair Display',serif;
-font-size:23px;
-color:var(--dark);
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
 }
 
-.logo small{
-font-size:9px;
-letter-spacing:3px;
-color:var(--gold);
+.section {
+    padding: 85px 0;
 }
 
-.nav-links{
-display:flex;
-align-items:center;
-gap:24px;
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
 }
 
-.nav-links a{
-font-size:12px;
-font-weight:600;
-transition:.3s;
+.section-heading span {
+    color: var(--secondary);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    text-transform: uppercase;
 }
 
-.nav-links a:hover{color:var(--gold)}
-
-.nav-actions{
-display:flex;
-align-items:center;
-gap:20px;
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin: 10px 0;
+    color: var(--primary-dark);
 }
 
-.nav-actions button{
-border:none;
-background:none;
-font-size:19px;
-color:var(--green);
-position:relative;
+.section-heading p {
+    color: var(--gray);
+    font-size: 14px;
 }
 
-.cart-count{
-position:absolute;
-right:-10px;
-top:-9px;
-background:var(--gold);
-color:white;
-width:18px;
-height:18px;
-border-radius:50%;
-font-size:10px;
-display:grid;
-place-items:center;
+/* -------------------- ANNOUNCEMENT -------------------- */
+
+.announcement {
+    background: var(--primary-dark);
+    color: white;
+    text-align: center;
+    padding: 9px;
+    font-size: 12px;
+    letter-spacing: 1px;
 }
 
-.menu-toggle{display:none}
-
-.btn{
-display:inline-block;
-border:0;
-padding:14px 25px;
-background:var(--green);
-color:white;
-font-size:11px;
-font-weight:700;
-letter-spacing:1px;
-transition:.3s;
-border-radius:4px;
+.announcement i {
+    color: #e6c69e;
+    margin-right: 7px;
 }
 
-.btn:hover{
-background:var(--dark);
-transform:translateY(-2px);
+/* -------------------- HEADER -------------------- */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
 }
 
-.btn-outline{
-background:transparent;
-border:1px solid var(--green);
-color:var(--green);
+.navbar {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
 }
 
-.hero{
-min-height:590px;
-display:flex;
-align-items:center;
-background:
-linear-gradient(90deg,#173421dc,#17342125),
-url('https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1800&q=85') center/cover;
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
-.hero-content{
-max-width:600px;
-color:white;
-padding:80px 0;
+.logo-symbol {
+    width: 48px;
+    height: 48px;
+    background: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: bold;
+    border: 2px solid var(--secondary);
 }
 
-.hero-content span{
-color:#e3c49b;
-letter-spacing:4px;
-font-size:12px;
-font-weight:bold;
+.logo-text h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--primary-dark);
+    font-size: 23px;
+    line-height: 1.1;
 }
 
-.hero-content h2{
-font-family:'Playfair Display',serif;
-font-size:65px;
-line-height:1.15;
-margin:20px 0;
+.logo-text small {
+    letter-spacing: 3px;
+    color: var(--secondary);
+    font-size: 9px;
+    font-weight: bold;
 }
 
-.hero-content p{
-font-size:14px;
-color:#eee;
-margin-bottom:30px;
-max-width:470px;
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
 }
 
-.hero-buttons{display:flex;gap:13px;flex-wrap:wrap}
-
-.hero .btn-outline{
-border-color:white;
-color:white;
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
 }
 
-.features{
-background:var(--cream);
-padding:25px 0;
+.nav-links a:hover {
+    color: var(--secondary);
 }
 
-.feature-grid{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:20px;
+.nav-actions {
+    display: flex;
+    gap: 18px;
+    align-items: center;
 }
 
-.feature{
-display:flex;
-align-items:center;
-justify-content:center;
-gap:12px;
+.nav-actions button {
+    border: none;
+    background: none;
+    font-size: 18px;
+    color: var(--primary-dark);
+    position: relative;
 }
 
-.feature i{
-font-size:25px;
-color:var(--green);
+.cart-count {
+    position: absolute;
+    background: var(--secondary);
+    color: white;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: -10px;
+    right: -10px;
 }
 
-.feature h4{font-size:12px}
-
-.feature p{font-size:10px;color:var(--gray)}
-
-.category-grid{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:20px;
+.menu-toggle {
+    display: none;
 }
 
-.category-card{
-height:280px;
-position:relative;
-overflow:hidden;
-border-radius:12px;
-cursor:pointer;
+/* -------------------- BUTTONS -------------------- */
+
+.btn {
+    display: inline-block;
+    border: none;
+    background: var(--primary);
+    color: white;
+    padding: 13px 26px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: 0.3s;
 }
 
-.category-card img{
-width:100%;
-height:100%;
-object-fit:cover;
-transition:.5s;
+.btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-3px);
 }
 
-.category-card:hover img{transform:scale(1.1)}
-
-.category-overlay{
-position:absolute;
-inset:0;
-background:linear-gradient(transparent,#000a);
-display:flex;
-flex-direction:column;
-justify-content:end;
-padding:22px;
-color:white;
+.btn-outline {
+    background: transparent;
+    color: var(--primary);
+    border: 1px solid var(--primary);
 }
 
-.category-overlay h3{
-font-family:'Playfair Display',serif;
-font-size:23px;
+.btn-outline:hover {
+    color: white;
 }
 
-.category-overlay p{font-size:11px}
+/* -------------------- HERO -------------------- */
 
-#products{background:#fafaf7}
-
-.filters{
-display:flex;
-justify-content:center;
-gap:10px;
-flex-wrap:wrap;
-margin-bottom:35px;
+.hero {
+    min-height: 590px;
+    background:
+        linear-gradient(90deg, rgba(24,48,31,0.86), rgba(24,48,31,0.2)),
+        url('https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1800&q=85') center/cover;
+    display: flex;
+    align-items: center;
 }
 
-.filter-btn{
-padding:11px 19px;
-border:1px solid var(--border);
-background:white;
-border-radius:25px;
-font-size:11px;
-transition:.3s;
+.hero-content {
+    max-width: 590px;
+    color: white;
+    padding: 80px 0;
+}
+
+.hero-content .tag {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #e9c9a0;
+    font-weight: bold;
+}
+
+.hero-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.13;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    max-width: 450px;
+    color: #eeeeee;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero .btn-outline {
+    border-color: white;
+    color: white;
+}
+
+.hero .btn-outline:hover {
+    background: white;
+    color: var(--primary);
+}
+
+/* -------------------- FEATURES -------------------- */
+
+.features {
+    background: var(--cream);
+    padding: 25px 0;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    justify-content: center;
+}
+
+.feature-item i {
+    font-size: 23px;
+    color: var(--primary);
+}
+
+.feature-item h4 {
+    font-size: 12px;
+}
+
+.feature-item p {
+    color: var(--gray);
+    font-size: 10px;
+}
+
+/* -------------------- CATEGORY -------------------- */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+
+.category-card {
+    position: relative;
+    height: 270px;
+    overflow: hidden;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.category-card:hover img {
+    transform: scale(1.1);
+}
+
+.category-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent,rgba(0,0,0,0.75));
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 22px;
+    color: white;
+}
+
+.category-overlay h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 23px;
+}
+
+.category-overlay p {
+    font-size: 11px;
+}
+
+/* -------------------- PRODUCT FILTERS -------------------- */
+
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    border: 1px solid var(--border);
+    background: white;
+    padding: 10px 19px;
+    border-radius: 30px;
+    font-size: 11px;
+    transition: 0.3s;
 }
 
 .filter-btn.active,
-.filter-btn:hover{
-background:var(--green);
-color:white;
+.filter-btn:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
 }
 
-.product-grid{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:22px;
+/* -------------------- PRODUCT GRID -------------------- */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
 }
 
-.product-card{
-border:1px solid var(--border);
-background:white;
-border-radius:10px;
-overflow:hidden;
-transition:.3s;
+.product-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+    position: relative;
 }
 
-.product-card:hover{
-transform:translateY(-5px);
-box-shadow:0 10px 30px #00000012;
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
 }
 
-.product-image{
-height:280px;
-position:relative;
-background:#f5f3ed;
-overflow:hidden;
+.product-image {
+    height: 265px;
+    background: #f4f3ed;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
 }
 
-.product-image img{
-width:100%;
-height:100%;
-object-fit:contain;
-padding:10px;
-transition:.4s;
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
 }
 
-.product-card:hover .product-image img{
-transform:scale(1.04);
+.product-card:hover .product-image img {
+    transform: scale(1.06);
 }
 
-.product-badge{
-position:absolute;
-top:12px;
-left:12px;
-z-index:2;
-background:var(--green);
-color:white;
-padding:6px 10px;
-font-size:9px;
+.product-badge {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    background: var(--primary);
+    color: white;
+    padding: 5px 10px;
+    font-size: 9px;
+    border-radius: 3px;
+    z-index: 2;
 }
 
-.wishlist{
-position:absolute;
-top:12px;
-right:12px;
-width:34px;
-height:34px;
-border:0;
-border-radius:50%;
-background:white;
-color:var(--green);
-z-index:3;
+.wishlist-btn {
+    position: absolute;
+    right: 13px;
+    top: 13px;
+    width: 33px;
+    height: 33px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: var(--primary);
+    z-index: 2;
 }
 
-.wishlist.active{color:#df526b}
-
-.product-info{padding:16px}
-
-.product-category{
-font-size:10px;
-color:var(--gold);
-text-transform:uppercase;
-letter-spacing:1px;
-font-weight:bold;
+.wishlist-btn.active {
+    color: #d85b68;
 }
 
-.product-info h3{
-font-size:14px;
-margin:7px 0;
+.product-info {
+    padding: 17px;
 }
 
-.product-info p{
-font-size:11px;
-color:var(--gray);
-min-height:35px;
+.product-category {
+    font-size: 10px;
+    color: var(--secondary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
 }
 
-.rating{
-color:#d3a34e;
-font-size:11px;
-margin:9px 0;
+.product-info h3 {
+    font-size: 14px;
+    margin: 7px 0;
 }
 
-.price{
-display:flex;
-gap:10px;
-align-items:center;
-margin:10px 0;
+.product-description {
+    color: var(--gray);
+    font-size: 11px;
+    min-height: 36px;
 }
 
-.price strong{
-color:var(--green);
-font-size:17px;
+.product-rating {
+    color: #d5a34f;
+    font-size: 11px;
+    margin: 8px 0;
 }
 
-.price del{
-color:#aaa;
-font-size:11px;
+.product-price {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 10px 0;
 }
 
-.add-cart{
-width:100%;
-padding:12px;
-background:var(--green);
-color:white;
-border:0;
-border-radius:4px;
-font-size:11px;
-font-weight:bold;
+.product-price strong {
+    color: var(--primary);
+    font-size: 17px;
 }
 
-.add-cart:hover{background:var(--dark)}
-
-.offer{
-background:var(--dark);
-color:white;
-padding:75px 0;
+.product-price del {
+    color: #aaa;
+    font-size: 11px;
 }
 
-.offer-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-align-items:center;
-gap:50px;
+.add-cart {
+    width: 100%;
+    background: var(--primary);
+    border: none;
+    color: white;
+    padding: 11px;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 4px;
 }
 
-.offer img{
-height:400px;
-width:100%;
-object-fit:cover;
-border-radius:12px;
+.add-cart:hover {
+    background: var(--primary-dark);
 }
 
-.offer-content span{
-color:var(--gold);
-letter-spacing:3px;
-font-size:12px;
+/* -------------------- SPECIAL OFFER -------------------- */
+
+.offer-section {
+    background: var(--primary-dark);
+    color: white;
+    padding: 75px 0;
+    margin: 30px 0;
 }
 
-.offer-content h2{
-font-family:'Playfair Display',serif;
-font-size:44px;
-margin:15px 0;
+.offer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
 }
 
-.offer-content p{
-font-size:13px;
-color:#ddd;
-margin-bottom:25px;
+.offer-image img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 12px;
 }
 
-.concern-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px;
+.offer-content span {
+    color: #d9bd94;
+    font-size: 12px;
+    letter-spacing: 3px;
 }
 
-.concern{
-padding:30px;
-background:var(--cream);
-text-align:center;
-border-radius:10px;
+.offer-content h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 43px;
+    margin: 15px 0;
 }
 
-.concern i{
-font-size:30px;
-color:var(--green);
-margin-bottom:15px;
+.offer-content p {
+    color: #ddd;
+    font-size: 13px;
+    margin-bottom: 25px;
 }
 
-.concern h3{
-font-family:'Playfair Display',serif;
-margin-bottom:10px;
+/* -------------------- HAIR CONCERNS -------------------- */
+
+.concern-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
 }
 
-.concern p{
-font-size:12px;
-color:var(--gray);
-margin-bottom:15px;
+.concern-card {
+    background: var(--cream);
+    padding: 30px 25px;
+    text-align: center;
+    border-radius: 12px;
+    transition: 0.3s;
 }
 
-.about{background:var(--cream)}
-
-.about-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:55px;
-align-items:center;
+.concern-card:hover {
+    background: var(--primary-light);
+    transform: translateY(-5px);
 }
 
-.about img{
-height:440px;
-width:100%;
-object-fit:cover;
-border-radius:12px;
+.concern-card i {
+    font-size: 30px;
+    color: var(--primary);
+    margin-bottom: 15px;
 }
 
-.about-content span{
-color:var(--gold);
-letter-spacing:3px;
-font-size:11px;
+.concern-card h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 20px;
+    margin-bottom: 10px;
 }
 
-.about-content h2{
-font-family:'Playfair Display',serif;
-font-size:42px;
-margin:15px 0;
+.concern-card p {
+    color: var(--gray);
+    font-size: 12px;
+    margin-bottom: 15px;
 }
 
-.about-content p{
-font-size:13px;
-color:var(--gray);
-margin-bottom:15px;
+/* -------------------- ABOUT -------------------- */
+
+.about {
+    background: var(--cream);
 }
 
-.about-content li{
-font-size:12px;
-margin:12px 0;
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
 }
 
-.about-content li i{
-color:var(--green);
-margin-right:10px;
+.about-images {
+    position: relative;
 }
 
-.testimonial-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px;
+.about-images img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
 }
 
-.testimonial{
-padding:30px;
-background:var(--cream);
-border-radius:10px;
+.about-content span {
+    color: var(--secondary);
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: bold;
 }
 
-.testimonial .stars{
-color:#d3a34e;
-margin-bottom:15px;
+.about-content h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 40px;
+    color: var(--primary-dark);
+    margin: 15px 0;
 }
 
-.testimonial p{
-font-size:12px;
-color:var(--gray);
-margin-bottom:20px;
+.about-content p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-bottom: 15px;
 }
 
-.testimonial h4{font-size:12px}
-
-.newsletter{
-padding:65px 0;
-text-align:center;
-background:var(--pink);
+.about-points {
+    margin: 25px 0;
 }
 
-.newsletter h2{
-font-family:'Playfair Display',serif;
-font-size:34px;
+.about-points li {
+    margin-bottom: 12px;
+    font-size: 13px;
 }
 
-.newsletter p{
-font-size:12px;
-color:var(--gray);
-margin:10px 0 20px;
+.about-points i {
+    color: var(--primary);
+    margin-right: 10px;
 }
 
-.newsletter form{
-display:flex;
-max-width:480px;
-margin:auto;
+/* -------------------- TESTIMONIAL -------------------- */
+
+.testimonials {
+    background: white;
 }
 
-.newsletter input{
-flex:1;
-min-width:0;
-padding:14px;
-border:1px solid var(--border);
-outline:none;
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
 }
 
-.contact-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:50px;
+.testimonial-card {
+    background: var(--cream);
+    padding: 28px;
+    border-radius: 12px;
 }
 
-.contact-info h3{
-font-family:'Playfair Display',serif;
-font-size:29px;
-margin-bottom:15px;
+.testimonial-stars {
+    color: #d7a84e;
+    margin-bottom: 15px;
 }
 
-.contact-info p{
-font-size:13px;
-color:var(--gray);
-margin-bottom:20px;
+.testimonial-card p {
+    color: var(--gray);
+    font-size: 12px;
+    margin-bottom: 20px;
 }
 
-.contact-detail{
-display:flex;
-gap:15px;
-margin:20px 0;
-align-items:center;
+.customer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
-.contact-detail i{
-font-size:20px;
-color:var(--green);
+.customer-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--primary-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
 }
 
-.contact-detail h4{font-size:12px}
+.customer h4 {
+    font-size: 12px;
+}
 
-.contact-detail span{
-font-size:12px;
-color:var(--gray);
+.customer small {
+    color: var(--gray);
+    font-size: 10px;
+}
+
+/* -------------------- NEWSLETTER -------------------- */
+
+.newsletter {
+    background: var(--pink);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.newsletter h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 32px;
+    color: var(--primary-dark);
+}
+
+.newsletter p {
+    font-size: 12px;
+    color: var(--gray);
+    margin: 10px 0 22px;
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 470px;
+    margin: auto;
+}
+
+.newsletter-form input {
+    flex: 1;
+    border: 1px solid var(--border);
+    padding: 14px;
+    outline: none;
+    min-width: 0;
+}
+
+/* -------------------- CONTACT -------------------- */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-info h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.contact-detail {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.contact-detail i {
+    color: var(--primary);
+    font-size: 20px;
+    width: 25px;
+}
+
+.contact-detail h4 {
+    font-size: 12px;
+}
+
+.contact-detail span {
+    font-size: 12px;
+    color: var(--gray);
 }
 
 .contact-form input,
-.contact-form textarea{
-width:100%;
-padding:14px;
-border:1px solid var(--border);
-margin-bottom:12px;
-outline:none;
-font-size:12px;
+.contact-form textarea {
+    width: 100%;
+    border: 1px solid var(--border);
+    padding: 14px;
+    margin-bottom: 13px;
+    outline: none;
+    font-size: 12px;
+    border-radius: 4px;
 }
 
-.contact-form textarea{
-height:120px;
-resize:vertical;
+.contact-form textarea {
+    height: 120px;
+    resize: vertical;
 }
 
-.payment-section{
-background:var(--cream);
-padding:65px 0;
+/* -------------------- PAYMENT -------------------- */
+
+.payment-section {
+    background: var(--cream);
+    padding: 65px 0;
 }
 
-.payment-card{
-background:white;
-max-width:650px;
-margin:auto;
-padding:35px;
-text-align:center;
-border-radius:12px;
-box-shadow:0 10px 30px #0000000a;
+.payment-card {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    border-radius: 14px;
+    padding: 35px;
+    box-shadow: var(--shadow);
+    text-align: center;
 }
 
-.payment-card h2{
-font-family:'Playfair Display',serif;
-font-size:30px;
+.payment-card h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 29px;
+    color: var(--primary-dark);
 }
 
-.payment-card p{
-font-size:12px;
-color:var(--gray);
-margin:12px 0;
+.payment-card p {
+    font-size: 12px;
+    color: var(--gray);
+    margin: 12px 0;
 }
 
-.payment-number{
-background:#eaf0e9;
-color:var(--green);
-font-size:27px;
-font-weight:bold;
-letter-spacing:3px;
-padding:18px;
-margin:20px 0;
+.payment-number {
+    background: var(--primary-light);
+    padding: 18px;
+    border-radius: 8px;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary);
+    margin: 20px 0;
+    letter-spacing: 2px;
 }
 
-.payment-methods{
-display:flex;
-justify-content:center;
-flex-wrap:wrap;
-gap:10px;
-margin:20px 0;
+.payment-methods {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 20px 0;
 }
 
-.payment-methods span{
-background:var(--cream);
-padding:10px 15px;
-font-size:11px;
+.payment-methods span {
+    padding: 10px 17px;
+    background: var(--cream);
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
 }
 
-footer{
-background:#1e3024;
-color:white;
-padding:60px 0 20px;
+/* -------------------- FOOTER -------------------- */
+
+footer {
+    background: #1e3024;
+    color: white;
+    padding: 65px 0 20px;
 }
 
-.footer-grid{
-display:grid;
-grid-template-columns:1.5fr 1fr 1fr 1fr;
-gap:30px;
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 35px;
 }
 
-.footer-brand h2{
-font-family:'Playfair Display',serif;
-font-size:26px;
+.footer-brand h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 27px;
 }
 
-.footer-brand p{
-font-size:11px;
-color:#ccc;
-margin-top:15px;
+.footer-brand p {
+    font-size: 11px;
+    color: #bdc9bf;
+    margin-top: 15px;
+    max-width: 260px;
 }
 
-.footer-column h3{
-font-size:13px;
-margin-bottom:20px;
+.footer-column h3 {
+    font-size: 14px;
+    margin-bottom: 20px;
 }
 
-.footer-column a{
-display:block;
-font-size:11px;
-color:#ccc;
-margin-bottom:12px;
+.footer-column a {
+    display: block;
+    font-size: 11px;
+    color: #bdc9bf;
+    margin-bottom: 12px;
 }
 
-.footer-column a:hover{color:white}
-
-.social{
-display:flex;
-gap:12px;
-margin-top:20px;
+.footer-column a:hover {
+    color: white;
 }
 
-.social a{
-height:35px;
-width:35px;
-border:1px solid #667a69;
-border-radius:50%;
-display:grid;
-place-items:center;
+.social-links {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
 }
 
-.copyright{
-border-top:1px solid #44574a;
-text-align:center;
-padding-top:20px;
-margin-top:40px;
-font-size:10px;
-color:#ccc;
+.social-links a {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #607567;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
 }
 
-.cart-overlay{
-display:none;
-position:fixed;
-inset:0;
-background:#0008;
-z-index:2000;
+.copyright {
+    border-top: 1px solid #455b49;
+    margin-top: 45px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 10px;
+    color: #bdc9bf;
 }
 
-.cart-sidebar{
-position:fixed;
-right:-450px;
-top:0;
-height:100%;
-width:400px;
-max-width:90%;
-background:white;
-z-index:2001;
-padding:25px;
-transition:.4s;
-overflow-y:auto;
+/* -------------------- CART SIDEBAR -------------------- */
+
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 2000;
+    display: none;
 }
 
-.cart-sidebar.active{right:0}
-
-.cart-header{
-display:flex;
-justify-content:space-between;
-padding-bottom:15px;
-border-bottom:1px solid var(--border);
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -450px;
+    width: 400px;
+    max-width: 90%;
+    height: 100%;
+    background: white;
+    z-index: 2001;
+    padding: 25px;
+    transition: 0.4s;
+    overflow-y: auto;
 }
 
-.cart-header h3{
-font-family:'Playfair Display',serif;
+.cart-sidebar.active {
+    right: 0;
 }
 
-.cart-header button{
-background:none;
-border:none;
-font-size:22px;
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 15px;
 }
 
-.cart-item{
-display:flex;
-gap:12px;
-padding:15px 0;
-border-bottom:1px solid var(--border);
-align-items:center;
+.cart-header h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 22px;
 }
 
-.cart-item img{
-width:65px;
-height:65px;
-object-fit:contain;
-background:var(--cream);
+.close-cart {
+    border: none;
+    background: none;
+    font-size: 22px;
 }
 
-.cart-item-info{flex:1}
-
-.cart-item-info h4{font-size:11px}
-
-.cart-item-info p{
-font-size:12px;
-color:var(--green);
-font-weight:bold;
+.cart-item {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
 }
 
-.quantity-control{
-display:flex;
-gap:10px;
-align-items:center;
-margin-top:5px;
+.cart-item img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    background: var(--cream);
+    border-radius: 5px;
 }
 
-.quantity-control button{
-height:23px;
-width:23px;
-background:white;
-border:1px solid var(--border);
+.cart-item-info {
+    flex: 1;
 }
 
-.remove-item{
-border:0;
-background:white;
-color:#d55;
+.cart-item-info h4 {
+    font-size: 11px;
 }
 
-.cart-total{
-display:flex;
-justify-content:space-between;
-margin-top:25px;
-font-weight:bold;
+.cart-item-info p {
+    font-size: 12px;
+    color: var(--primary);
+    font-weight: bold;
 }
 
-.cart-total strong{
-color:var(--green);
-font-size:19px;
+.quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 5px;
 }
 
-.checkout-btn{
-width:100%;
-margin-top:20px;
+.quantity-control button {
+    width: 23px;
+    height: 23px;
+    border: 1px solid var(--border);
+    background: white;
 }
 
-.modal-overlay{
-display:none;
-position:fixed;
-inset:0;
-background:#0009;
-z-index:3000;
-align-items:center;
-justify-content:center;
-padding:15px;
+.remove-item {
+    color: #c45d5d;
+    background: none;
+    border: none;
 }
 
-.modal{
-background:white;
-padding:30px;
-width:500px;
-max-width:100%;
-max-height:90vh;
-overflow:auto;
-border-radius:10px;
-position:relative;
+.cart-total {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
 }
 
-.modal-close{
-position:absolute;
-top:15px;
-right:18px;
-background:none;
-border:0;
-font-size:22px;
+.cart-total strong {
+    color: var(--primary);
+    font-size: 19px;
 }
 
-.modal h2{
-font-family:'Playfair Display',serif;
-margin-bottom:20px;
+.checkout-btn {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* -------------------- MODAL -------------------- */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.modal {
+    background: white;
+    width: 500px;
+    max-width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    right: 18px;
+    top: 15px;
+    border: none;
+    background: none;
+    font-size: 22px;
+}
+
+.modal h2 {
+    font-family: 'Playfair Display',serif;
+    color: var(--primary-dark);
+    margin-bottom: 20px;
 }
 
 .checkout-form input,
 .checkout-form textarea,
-.checkout-form select{
-width:100%;
-padding:13px;
-border:1px solid var(--border);
-margin-bottom:12px;
-font-size:12px;
+.checkout-form select {
+    width: 100%;
+    border: 1px solid var(--border);
+    padding: 12px;
+    margin-bottom: 12px;
+    outline: none;
+    border-radius: 4px;
+    font-size: 12px;
 }
 
-.checkout-form textarea{height:80px}
-
-.checkout-total{
-padding:15px;
-background:var(--cream);
-display:flex;
-justify-content:space-between;
-margin-bottom:15px;
+.checkout-form textarea {
+    height: 75px;
 }
 
-.toast{
-position:fixed;
-bottom:25px;
-left:50%;
-transform:translate(-50%,100px);
-background:var(--dark);
-color:white;
-padding:14px 25px;
-font-size:12px;
-z-index:5000;
-transition:.3s;
+.checkout-total {
+    background: var(--cream);
+    padding: 15px;
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
 }
 
-.toast.show{transform:translate(-50%,0)}
+/* -------------------- TOAST -------------------- */
 
-.scroll-top{
-display:none;
-position:fixed;
-bottom:25px;
-right:25px;
-width:42px;
-height:42px;
-border:0;
-border-radius:50%;
-background:var(--green);
-color:white;
-z-index:999;
+.toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%,100px);
+    background: var(--primary-dark);
+    color: white;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-size: 12px;
+    z-index: 5000;
+    transition: 0.4s;
 }
 
-@media(max-width:1000px){
-.product-grid{grid-template-columns:repeat(3,1fr)}
-.category-grid{grid-template-columns:repeat(2,1fr)}
-.footer-grid{grid-template-columns:repeat(2,1fr)}
-.nav-links{gap:12px}
+.toast.show {
+    transform: translate(-50%,0);
 }
 
-@media(max-width:768px){
-.section{padding:55px 0}
-.menu-toggle{display:block}
-.nav-links{
-display:none;
-position:absolute;
-top:85px;
-left:0;
-width:100%;
-background:white;
-padding:25px 5%;
-flex-direction:column;
-align-items:flex-start;
-box-shadow:0 10px 20px #0001;
-}
-.nav-links.active{display:flex}
-.hero{min-height:500px}
-.hero-content h2{font-size:43px}
-.feature-grid{grid-template-columns:repeat(2,1fr)}
-.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.product-image{height:220px}
-.offer-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
-.concern-grid,.testimonial-grid{grid-template-columns:1fr}
-.offer img{height:300px}
-.about img{height:300px}
-.heading h2{font-size:30px}
+/* -------------------- SCROLL TOP -------------------- */
+
+.scroll-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 42px;
+    height: 42px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    z-index: 900;
+    display: none;
 }
 
-@media(max-width:480px){
-.container{width:93%}
-.logo h1{font-size:19px}
-.logo-circle{width:40px;height:40px}
-.product-image{height:175px}
-.product-info{padding:10px}
-.product-info h3{font-size:12px}
-.product-info p{font-size:10px}
-.product-grid{gap:10px}
-.category-card{height:190px}
-.category-overlay h3{font-size:18px}
-.hero-content h2{font-size:37px}
-.footer-grid{grid-template-columns:1fr 1fr}
-.payment-number{font-size:20px}
+/* -------------------- RESPONSIVE -------------------- */
+
+@media(max-width:1000px) {
+
+    .product-grid {
+        grid-template-columns: repeat(3,1fr);
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 5%;
+        display: none;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2,1fr);
+        gap: 13px;
+    }
+
+    .product-image {
+        height: 210px;
+    }
+
+    .offer-grid,
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .concern-grid,
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 520px;
+    }
+
+    .hero-content h2 {
+        font-size: 43px;
+    }
+
+    .about-images img {
+        height: 300px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+}
+
+@media(max-width:480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .logo-text h1 {
+        font-size: 19px;
+    }
+
+    .logo-symbol {
+        width: 40px;
+        height: 40px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .product-image {
+        height: 165px;
+    }
+
+    .product-info {
+        padding: 10px;
+    }
+
+    .product-info h3 {
+        font-size: 12px;
+    }
+
+    .product-description {
+        font-size: 10px;
+    }
+
+    .category-card {
+        height: 190px;
+    }
+
+    .hero-content h2 {
+        font-size: 37px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .payment-number {
+        font-size: 19px;
+    }
+
 }
 </style>
 </head>
 
 <body>
 
+<!-- ANNOUNCEMENT -->
+
 <div class="announcement">
-<i class="fa-solid fa-leaf"></i>
-WELCOME TO ABR HAIRCARE — YOUR HAIR, OUR CARE
+    <i class="fa-solid fa-leaf"></i>
+    WELCOME TO ABR HAIRCARE | BEAUTIFUL HAIR STARTS HERE
 </div>
+
+<!-- HEADER -->
 
 <header>
-<div class="container navbar">
+    <div class="container navbar">
 
-<a href="#home" class="logo">
-<div class="logo-circle">ABR</div>
-<div>
-<h1>ABR Haircare</h1>
-<small>YOUR HAIR, OUR CARE</small>
-</div>
-</a>
+        <a href="#home" class="logo">
+            <div class="logo-symbol">ABR</div>
+            <div class="logo-text">
+                <h1>ABR Haircare</h1>
+                <small>YOUR HAIR, OUR CARE</small>
+            </div>
+        </a>
 
-<nav class="nav-links">
-<a href="#home">Home</a>
-<a href="#categories">Categories</a>
-<a href="#products">Products</a>
-<a href="#concerns">Hair Concerns</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
-<a href="#payment">Payments</a>
-</nav>
+        <nav class="nav-links">
 
-<div class="nav-actions">
-<button id="searchToggle"><i class="fa-solid fa-magnifying-glass"></i></button>
-<button id="cartToggle">
-<i class="fa-solid fa-bag-shopping"></i>
-<span class="cart-count" id="cartCount">0</span>
-</button>
-<button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
-</div>
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#concerns">Hair Concerns</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+            <a href="#payment">Payments</a>
 
-</div>
+        </nav>
+
+        <div class="nav-actions">
+
+            <button id="searchToggle" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button id="cartToggle" aria-label="Shopping cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </div>
 </header>
 
-<div id="searchBar" style="display:none;padding:15px;background:var(--cream)">
-<div class="container">
-<input id="searchInput" type="search" placeholder="Search your favourite haircare products..." style="width:100%;padding:14px;border:1px solid #ddd">
+<!-- SEARCH BAR -->
+
+<div id="searchBar" style="display:none;background:#f8f6f0;padding:15px;">
+    <div class="container">
+        <input type="text" id="searchInput"
+        placeholder="Search shampoos, conditioners, serums, oils..."
+        style="width:100%;padding:14px;border:1px solid #ddd;">
+    </div>
 </div>
-</div>
+
+<!-- HERO -->
 
 <section class="hero" id="home">
-<div class="container">
-<div class="hero-content">
-<span>WELCOME TO ABR HAIRCARE</span>
-<h2>Beautiful Hair Begins With The Right Care.</h2>
-<p>Discover your perfect haircare routine with our collection of shampoos, conditioners, nourishing oils, serums, masks and accessories.</p>
-<div class="hero-buttons">
-<a href="#products" class="btn">SHOP NOW</a>
-<a href="#about" class="btn btn-outline">DISCOVER MORE</a>
-</div>
-</div>
-</div>
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <span class="tag">WELCOME TO ABR HAIRCARE</span>
+
+            <h2>Your Hair Deserves The Best Care.</h2>
+
+            <p>
+                Discover your perfect haircare routine with our collection
+                of shampoos, conditioners, nourishing oils, serums and
+                accessories. Care for your hair, naturally and beautifully.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#products" class="btn">
+                    SHOP COLLECTION
+                </a>
+
+                <a href="#about" class="btn btn-outline">
+                    DISCOVER MORE
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
+
+<!-- FEATURES -->
 
 <section class="features">
-<div class="container feature-grid">
-<div class="feature"><i class="fa-solid fa-leaf"></i><div><h4>Haircare Essentials</h4><p>For every hair type</p></div></div>
-<div class="feature"><i class="fa-solid fa-truck-fast"></i><div><h4>Easy Ordering</h4><p>Simple shopping</p></div></div>
-<div class="feature"><i class="fa-solid fa-heart"></i><div><h4>Quality Collection</h4><p>Carefully selected</p></div></div>
-<div class="feature"><i class="fa-solid fa-headset"></i><div><h4>Customer Support</h4><p>We're here to help</p></div></div>
-</div>
+
+    <div class="container feature-grid">
+
+        <div class="feature-item">
+            <i class="fa-solid fa-leaf"></i>
+            <div>
+                <h4>Hair Loving Care</h4>
+                <p>Products for every hair type</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fa-solid fa-truck-fast"></i>
+            <div>
+                <h4>Easy Shopping</h4>
+                <p>Convenient order placement</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fa-solid fa-shield-heart"></i>
+            <div>
+                <h4>Quality Collection</h4>
+                <p>Carefully selected products</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fa-solid fa-headset"></i>
+            <div>
+                <h4>Customer Support</h4>
+                <p>We're here to help</p>
+            </div>
+        </div>
+
+    </div>
+
 </section>
+
+<!-- CATEGORIES -->
 
 <section class="section" id="categories">
-<div class="container">
-<div class="heading">
-<span>EXPLORE OUR COLLECTION</span>
-<h2>Shop By Category</h2>
-<p>Everything your hair needs in one place.</p>
-</div>
 
-<div class="category-grid">
+    <div class="container">
 
-<div class="category-card" data-category="shampoo">
-<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85" alt="Shampoo bottles">
-<div class="category-overlay"><h3>Shampoo</h3><p>Cleanse and refresh</p></div>
-</div>
+        <div class="section-heading">
+            <span>EXPLORE OUR COLLECTION</span>
+            <h2>Shop By Category</h2>
+            <p>Everything your hair needs, all in one place.</p>
+        </div>
 
-<div class="category-card" data-category="conditioner">
-<img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=85" alt="Hair conditioner">
-<div class="category-overlay"><h3>Conditioner</h3><p>Softness and smoothness</p></div>
-</div>
+        <div class="category-grid">
 
-<div class="category-card" data-category="serum">
-<img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=85" alt="Hair serum bottles">
-<div class="category-overlay"><h3>Hair Serums</h3><p>Shine and nourishment</p></div>
-</div>
+            <div class="category-card" data-category="shampoo">
+                <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="Hair shampoo">
+                <div class="category-overlay">
+                    <h3>Shampoo & Conditioner</h3>
+                    <p>Cleanse, nourish and protect.</p>
+                </div>
+            </div>
 
-<div class="category-card" data-category="accessory">
-<img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=700&q=85" alt="Hair accessories">
-<div class="category-overlay"><h3>Accessories</h3><p>Everyday essentials</p></div>
-</div>
+            <div class="category-card" data-category="serum">
+                <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=80" alt="Hair serum">
+                <div class="category-overlay">
+                    <h3>Hair Serums</h3>
+                    <p>Smoothness and shine.</p>
+                </div>
+            </div>
 
-</div>
-</div>
+            <div class="category-card" data-category="oil">
+                <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=80" alt="Hair oils">
+                <div class="category-overlay">
+                    <h3>Hair Oils</h3>
+                    <p>Deep nourishment.</p>
+                </div>
+            </div>
+
+            <div class="category-card" data-category="accessory">
+                <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=700&q=80" alt="Hair accessories">
+                <div class="category-overlay">
+                    <h3>Accessories</h3>
+                    <p>Beautiful everyday essentials.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
-<section class="section" id="products">
-<div class="container">
+<!-- PRODUCTS -->
 
-<div class="heading">
-<span>ABR HAIRCARE STORE</span>
-<h2>Our Haircare Collection</h2>
-<p>Find the right products for your hair journey.</p>
-</div>
+<section class="section" id="products" style="background:#fafaf7;">
 
-<div class="filters">
-<button class="filter-btn active" data-filter="all">All Products</button>
-<button class="filter-btn" data-filter="shampoo">Shampoo</button>
-<button class="filter-btn" data-filter="conditioner">Conditioner</button>
-<button class="filter-btn" data-filter="serum">Serums</button>
-<button class="filter-btn" data-filter="mask">Hair Masks</button>
-<button class="filter-btn" data-filter="oil">Hair Oils</button>
-<button class="filter-btn" data-filter="accessory">Accessories</button>
-</div>
+    <div class="container">
 
-<div class="product-grid" id="productGrid"></div>
+        <div class="section-heading">
 
-</div>
+            <span>ABR HAIRCARE STORE</span>
+
+            <h2>Our Best Haircare Collection</h2>
+
+            <p>Find the right products for your hair journey.</p>
+
+        </div>
+
+        <div class="filter-container">
+
+            <button class="filter-btn active" data-filter="all">All Products</button>
+
+            <button class="filter-btn" data-filter="shampoo">Shampoo</button>
+
+            <button class="filter-btn" data-filter="conditioner">Conditioner</button>
+
+            <button class="filter-btn" data-filter="serum">Serum</button>
+
+            <button class="filter-btn" data-filter="mask">Hair Masks</button>
+
+            <button class="filter-btn" data-filter="oil">Hair Oils</button>
+
+            <button class="filter-btn" data-filter="accessory">Accessories</button>
+
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+            <!-- PRODUCTS GENERATED WITH JAVASCRIPT -->
+
+        </div>
+
+    </div>
+
 </section>
 
-<section class="offer">
-<div class="container offer-grid">
-<div>
-<img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=900&q=85" alt="Haircare collection">
-</div>
-<div class="offer-content">
-<span>THE ABR HAIRCARE EXPERIENCE</span>
-<h2>Your Hair Deserves Extra Love.</h2>
-<p>Build a haircare routine that suits your needs. Discover nourishing oils, conditioning masks, serums and everyday essentials.</p>
-<a href="#products" class="btn">EXPLORE COLLECTION</a>
-</div>
-</div>
+<!-- SPECIAL OFFER -->
+
+<section class="offer-section">
+
+    <div class="container offer-grid">
+
+        <div class="offer-image">
+
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85" alt="ABR haircare collection">
+
+        </div>
+
+        <div class="offer-content">
+
+            <span>THE ABR HAIRCARE EXPERIENCE</span>
+
+            <h2>Love Your Hair. Every Single Day.</h2>
+
+            <p>
+                Your hair deserves attention, nourishment and care.
+                Explore our carefully selected collection and build
+                a routine that makes your hair feel beautiful.
+            </p>
+
+            <a href="#products" class="btn" style="background:#d0b28e;color:#233e2c;">
+                EXPLORE PRODUCTS
+            </a>
+
+        </div>
+
+    </div>
+
 </section>
+
+<!-- HAIR CONCERNS -->
 
 <section class="section" id="concerns">
-<div class="container">
-<div class="heading">
-<span>PERSONALIZED HAIRCARE</span>
-<h2>Shop By Hair Concern</h2>
-<p>Find products according to your hair needs.</p>
-</div>
 
-<div class="concern-grid">
-<div class="concern"><i class="fa-solid fa-droplet"></i><h3>Dry & Frizzy Hair</h3><p>Discover hydrating products and nourishing oils.</p><button class="btn concern-shop" data-filter="oil">SHOP NOW</button></div>
-<div class="concern"><i class="fa-solid fa-snowflake"></i><h3>Dandruff Care</h3><p>Explore scalp cleansing and anti-dandruff shampoos.</p><button class="btn concern-shop" data-filter="shampoo">SHOP NOW</button></div>
-<div class="concern"><i class="fa-solid fa-seedling"></i><h3>Hair Fall Care</h3><p>Explore scalp care and nourishing products.</p><button class="btn concern-shop" data-filter="serum">SHOP NOW</button></div>
-<div class="concern"><i class="fa-solid fa-spa"></i><h3>Damaged Hair</h3><p>Give your hair extra conditioning care.</p><button class="btn concern-shop" data-filter="mask">SHOP NOW</button></div>
-<div class="concern"><i class="fa-solid fa-star"></i><h3>Dull Hair</h3><p>Discover products for shine and softness.</p><button class="btn concern-shop" data-filter="serum">SHOP NOW</button></div>
-<div class="concern"><i class="fa-solid fa-heart"></i><h3>Daily Haircare</h3><p>Find everyday haircare essentials.</p><button class="btn concern-shop" data-filter="conditioner">SHOP NOW</button></div>
-</div>
-</div>
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>PERSONALIZED HAIRCARE</span>
+
+            <h2>Shop According To Your Hair Concern</h2>
+
+            <p>Every hair type deserves the right kind of care.</p>
+
+        </div>
+
+        <div class="concern-grid">
+
+            <div class="concern-card" data-filter-concern="shampoo">
+                <i class="fa-solid fa-droplet"></i>
+                <h3>Dry & Frizzy Hair</h3>
+                <p>Discover hydrating shampoos, masks and nourishing oils.</p>
+                <button class="btn concern-shop">SHOP NOW</button>
+            </div>
+
+            <div class="concern-card" data-filter-concern="shampoo">
+                <i class="fa-solid fa-snowflake"></i>
+                <h3>Dandruff Care</h3>
+                <p>Explore scalp cleansing and anti-dandruff products.</p>
+                <button class="btn concern-shop">SHOP NOW</button>
+            </div>
+
+            <div class="concern-card" data-filter-concern="serum">
+                <i class="fa-solid fa-wind"></i>
+                <h3>Hair Fall Care</h3>
+                <p>Find scalp oils and strengthening haircare products.</p>
+                <button class="btn concern-shop">SHOP NOW</button>
+            </div>
+
+            <div class="concern-card" data-filter-concern="mask">
+                <i class="fa-solid fa-spa"></i>
+                <h3>Damaged Hair</h3>
+                <p>Give your hair extra conditioning and repair care.</p>
+                <button class="btn concern-shop">SHOP NOW</button>
+            </div>
+
+            <div class="concern-card" data-filter-concern="oil">
+                <i class="fa-solid fa-seedling"></i>
+                <h3>Hair Growth Routine</h3>
+                <p>Discover nourishing scalp oils and massage essentials.</p>
+                <button class="btn concern-shop">SHOP NOW</button>
+            </div>
+
+            <div class="concern-card" data-filter-concern="conditioner">
+                <i class="fa-solid fa-star"></i>
+                <h3>Dull Hair</h3>
+                <p>Explore products that help improve softness and shine.</p>
+                <button class="btn concern-shop">SHOP NOW</button>
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
+
+<!-- ABOUT -->
 
 <section class="section about" id="about">
-<div class="container about-grid">
-<div>
-<img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=900&q=85" alt="Healthy beautiful hair">
-</div>
-<div class="about-content">
-<span>ABOUT OUR BRAND</span>
-<h2>Welcome To ABR Haircare</h2>
-<p>At ABR Haircare, we believe beautiful hair begins with the right care.</p>
-<p>Our collection includes shampoos, conditioners, hair oils, serums, masks and accessories to help you build an enjoyable everyday haircare routine.</p>
-<ul>
-<li><i class="fa-solid fa-circle-check"></i> Products for different hair concerns</li>
-<li><i class="fa-solid fa-circle-check"></i> Everyday haircare essentials</li>
-<li><i class="fa-solid fa-circle-check"></i> Different types of hair oils</li>
-<li><i class="fa-solid fa-circle-check"></i> Beautiful hair accessories</li>
-</ul>
-<a href="#products" class="btn">SHOP OUR PRODUCTS</a>
-</div>
-</div>
+
+    <div class="container about-grid">
+
+        <div class="about-images">
+
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=900&q=85" alt="Beautiful healthy hair">
+
+        </div>
+
+        <div class="about-content">
+
+            <span>OUR STORY</span>
+
+            <h2>Welcome To ABR Haircare</h2>
+
+            <p>
+                At ABR Haircare, we believe beautiful hair begins with
+                the right care. Our goal is to bring together a wide
+                collection of haircare essentials that make your
+                everyday routine easier and more enjoyable.
+            </p>
+
+            <p>
+                From nourishing shampoos and conditioners to hair
+                serums, oils, masks and accessories, we offer
+                products for different hair needs and preferences.
+            </p>
+
+            <ul class="about-points">
+
+                <li><i class="fa-solid fa-circle-check"></i> Products for different hair concerns</li>
+
+                <li><i class="fa-solid fa-circle-check"></i> Everyday haircare essentials</li>
+
+                <li><i class="fa-solid fa-circle-check"></i> A variety of hair oils and treatments</li>
+
+                <li><i class="fa-solid fa-circle-check"></i> Beautiful and practical accessories</li>
+
+            </ul>
+
+            <a href="#products" class="btn">EXPLORE OUR STORE</a>
+
+        </div>
+
+    </div>
+
 </section>
 
-<section class="section">
-<div class="container">
-<div class="heading">
-<span>CUSTOMER EXPERIENCE</span>
-<h2>Customer Love</h2>
-<p>We want every haircare experience to feel special.</p>
-</div>
-<div class="testimonial-grid">
-<div class="testimonial"><div class="stars">★★★★★</div><p>"A beautiful collection of haircare essentials. I love exploring the different products."</p><h4>Happy Customer</h4></div>
-<div class="testimonial"><div class="stars">★★★★★</div><p>"So many options for my haircare routine. The variety is lovely."</p><h4>Happy Customer</h4></div>
-<div class="testimonial"><div class="stars">★★★★★</div><p>"A convenient place to find my everyday haircare products."</p><h4>Happy Customer</h4></div>
-</div>
-</div>
+<!-- TESTIMONIALS -->
+
+<section class="section testimonials">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>OUR CUSTOMERS</span>
+
+            <h2>Customer Love</h2>
+
+            <p>We want every haircare experience to feel special.</p>
+
+        </div>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card">
+
+                <div class="testimonial-stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "I love having different haircare essentials
+                    available in one place. The collection is beautiful!"
+                </p>
+
+                <div class="customer">
+                    <div class="customer-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div>
+                        <h4>Customer One</h4>
+                        <small>Happy Customer</small>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <div class="testimonial-stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "The variety of products is really nice.
+                    I can explore different products for my hair routine."
+                </p>
+
+                <div class="customer">
+                    <div class="customer-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div>
+                        <h4>Customer Two</h4>
+                        <small>Happy Customer</small>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <div class="testimonial-stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "A lovely haircare store with shampoos,
+                    hair oils, serums and accessories."
+                </p>
+
+                <div class="customer">
+                    <div class="customer-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div>
+                        <h4>Customer Three</h4>
+                        <small>Happy Customer</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
+
+<!-- NEWSLETTER -->
 
 <section class="newsletter">
-<div class="container">
-<h2>Stay Connected With ABR</h2>
-<p>Subscribe for updates about new arrivals and special offers.</p>
-<form id="newsletterForm">
-<input type="email" placeholder="Enter your email address" required>
-<button class="btn">SUBSCRIBE</button>
-</form>
-</div>
+
+    <div class="container">
+
+        <h2>Stay Connected With ABR</h2>
+
+        <p>Subscribe to receive updates about our latest products and offers.</p>
+
+        <form class="newsletter-form" id="newsletterForm">
+
+            <input type="email" placeholder="Enter your email address" required>
+
+            <button type="submit" class="btn">SUBSCRIBE</button>
+
+        </form>
+
+    </div>
+
 </section>
+
+<!-- CONTACT -->
 
 <section class="section" id="contact">
-<div class="container">
-<div class="heading">
-<span>GET IN TOUCH</span>
-<h2>Contact ABR Haircare</h2>
-<p>We would love to hear from you.</p>
-</div>
-<div class="contact-grid">
-<div class="contact-info">
-<h3>Let's Talk Haircare!</h3>
-<p>Have questions about products or orders? Contact us.</p>
-<div class="contact-detail"><i class="fa-solid fa-phone"></i><div><h4>Contact Number</h4><span>9780654543</span></div></div>
-<div class="contact-detail"><i class="fa-brands fa-whatsapp"></i><div><h4>WhatsApp</h4><span>9780654543</span></div></div>
-<div class="contact-detail"><i class="fa-solid fa-store"></i><div><h4>Our Brand</h4><span>ABR Haircare</span></div></div>
-<a class="btn" href="https://wa.me/9779780654543" target="_blank">CHAT ON WHATSAPP</a>
-</div>
-<form class="contact-form" id="contactForm">
-<input id="contactName" placeholder="Your Name" required>
-<input id="contactEmail" type="email" placeholder="Your Email" required>
-<input id="contactPhone" placeholder="Phone Number">
-<textarea id="contactMessage" placeholder="Your Message" required></textarea>
-<button class="btn">SEND MESSAGE</button>
-</form>
-</div>
-</div>
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>GET IN TOUCH</span>
+
+            <h2>Contact ABR Haircare</h2>
+
+            <p>Have questions about products or orders? Contact us.</p>
+
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+
+                <h3>We'd Love To Hear From You!</h3>
+
+                <p>
+                    Whether you need help choosing a product,
+                    want to know about an order or have a question,
+                    feel free to contact us.
+                </p>
+
+                <div class="contact-detail">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <div>
+                        <h4>Phone / Payment Contact</h4>
+                        <span>9780654543</span>
+                    </div>
+
+                </div>
+
+                <div class="contact-detail">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    <div>
+                        <h4>WhatsApp</h4>
+                        <span>9780654543</span>
+                    </div>
+
+                </div>
+
+                <div class="contact-detail">
+
+                    <i class="fa-solid fa-store"></i>
+
+                    <div>
+                        <h4>Brand</h4>
+                        <span>ABR Haircare</span>
+                    </div>
+
+                </div>
+
+                <a href="https://wa.me/9779780654543?text=Hello%20ABR%20Haircare"
+                   target="_blank" class="btn">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    CHAT WITH US
+                </a>
+
+            </div>
+
+            <form class="contact-form" id="contactForm">
+
+                <input type="text" id="contactName" placeholder="Your Full Name" required>
+
+                <input type="email" id="contactEmail" placeholder="Your Email Address" required>
+
+                <input type="tel" id="contactPhone" placeholder="Your Phone Number">
+
+                <textarea id="contactMessage" placeholder="Write your message here..." required></textarea>
+
+                <button class="btn" type="submit">
+                    SEND MESSAGE
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
 </section>
+
+<!-- PAYMENT SECTION -->
 
 <section class="payment-section" id="payment">
-<div class="container">
-<div class="payment-card">
-<span style="color:var(--gold);letter-spacing:3px;font-size:11px">PAYMENT INFORMATION</span>
-<h2>Payment Details</h2>
-<p>For payment assistance and order confirmation, contact us using the number below.</p>
-<div class="payment-methods">
-<span><i class="fa-solid fa-mobile-screen"></i> Mobile Payment</span>
-<span><i class="fa-solid fa-wallet"></i> Digital Wallet</span>
-<span><i class="fa-solid fa-money-bill"></i> Cash Payment</span>
-</div>
-<p>Payment Contact Number</p>
-<div class="payment-number">9780654543</div>
-<button class="btn" id="copyPayment">COPY NUMBER</button>
-<a href="https://wa.me/9779780654543" target="_blank" class="btn btn-outline">PAYMENT SUPPORT</a>
-<p>Please verify the payment recipient before making a transfer.</p>
-</div>
-</div>
+
+    <div class="container">
+
+        <div class="payment-card">
+
+            <span style="color:#c5a47e;letter-spacing:3px;font-size:11px;font-weight:bold;">
+                SECURE ORDER PAYMENT
+            </span>
+
+            <h2>Payment Information</h2>
+
+            <p>
+                For payment assistance and order confirmation,
+                contact ABR Haircare using the number below.
+            </p>
+
+            <div class="payment-methods">
+
+                <span><i class="fa-solid fa-mobile-screen"></i> Mobile Payment</span>
+
+                <span><i class="fa-solid fa-wallet"></i> Digital Wallet</span>
+
+                <span><i class="fa-solid fa-money-bill"></i> Cash Payment</span>
+
+            </div>
+
+            <p>Payment Contact Number</p>
+
+            <div class="payment-number" id="paymentNumber">
+                9780654543
+            </div>
+
+            <button class="btn" id="copyPayment">
+                <i class="fa-solid fa-copy"></i>
+                COPY PAYMENT NUMBER
+            </button>
+
+            <a href="https://wa.me/9779780654543?text=Hello%20ABR%20Haircare%2C%20I%20need%20payment%20details."
+               target="_blank" class="btn btn-outline" style="margin-top:10px;">
+                PAYMENT SUPPORT
+            </a>
+
+            <p style="margin-top:20px;font-size:10px;">
+                Please verify the payment recipient before transferring money.
+                Send your payment confirmation to ABR Haircare.
+            </p>
+
+        </div>
+
+    </div>
+
 </section>
 
+<!-- FOOTER -->
+
 <footer>
-<div class="container">
-<div class="footer-grid">
-<div class="footer-brand">
-<h2>ABR Haircare</h2>
-<p>Your hair deserves the best. Explore our collection of shampoos, conditioners, oils, serums, masks and accessories.</p>
-<div class="social">
-<a href="#"><i class="fa-brands fa-instagram"></i></a>
-<a href="#"><i class="fa-brands fa-facebook"></i></a>
-<a href="https://wa.me/9779780654543"><i class="fa-brands fa-whatsapp"></i></a>
-</div>
-</div>
-<div class="footer-column">
-<h3>Quick Links</h3>
-<a href="#home">Home</a>
-<a href="#about">About Us</a>
-<a href="#products">Products</a>
-<a href="#contact">Contact</a>
-</div>
-<div class="footer-column">
-<h3>Our Products</h3>
-<a href="#products" data-footer-filter="shampoo">Shampoo</a>
-<a href="#products" data-footer-filter="conditioner">Conditioner</a>
-<a href="#products" data-footer-filter="serum">Serums</a>
-<a href="#products" data-footer-filter="oil">Hair Oils</a>
-<a href="#products" data-footer-filter="mask">Hair Masks</a>
-<a href="#products" data-footer-filter="accessory">Accessories</a>
-</div>
-<div class="footer-column">
-<h3>Customer Care</h3>
-<a href="#contact">Contact Us</a>
-<a href="#payment">Payment Details</a>
-<a href="https://wa.me/9779780654543">WhatsApp Support</a>
-</div>
-</div>
-<div class="copyright">© 2026 ABR Haircare. All Rights Reserved. | Your Hair, Our Care.</div>
-</div>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <h2>ABR Haircare</h2>
+
+                <p>
+                    Your hair deserves the best. Discover shampoos,
+                    conditioners, oils, serums, masks and accessories
+                    for your everyday haircare routine.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+
+                    <a href="https://wa.me/9779780654543" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+
+                <a href="#about">About Us</a>
+
+                <a href="#products">Products</a>
+
+                <a href="#categories">Categories</a>
+
+                <a href="#contact">Contact</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Our Products</h3>
+
+                <a href="#products" data-footer-filter="shampoo">Shampoo</a>
+
+                <a href="#products" data-footer-filter="conditioner">Conditioner</a>
+
+                <a href="#products" data-footer-filter="serum">Hair Serum</a>
+
+                <a href="#products" data-footer-filter="oil">Hair Oils</a>
+
+                <a href="#products" data-footer-filter="mask">Hair Masks</a>
+
+                <a href="#products" data-footer-filter="accessory">Accessories</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Customer Care</h3>
+
+                <a href="#contact">Contact Us</a>
+
+                <a href="#payment">Payment Information</a>
+
+                <a href="#products">Shopping</a>
+
+                <a href="https://wa.me/9779780654543">WhatsApp Support</a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            © 2026 ABR Haircare. All Rights Reserved.
+
+            <br>
+
+            Your Hair, Our Care.
+
+        </div>
+
+    </div>
+
 </footer>
+
+<!-- CART -->
 
 <div class="cart-overlay" id="cartOverlay"></div>
 
 <div class="cart-sidebar" id="cartSidebar">
-<div class="cart-header">
-<h3>Your Shopping Bag</h3>
-<button id="closeCart"><i class="fa-solid fa-xmark"></i></button>
+
+    <div class="cart-header">
+
+        <h3>Your Shopping Bag</h3>
+
+        <button class="close-cart" id="closeCart">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-total">
+
+        <span>Total Amount</span>
+
+        <strong id="cartTotal">NPR 0</strong>
+
+    </div>
+
+    <button class="btn checkout-btn" id="checkoutButton">
+        PROCEED TO CHECKOUT
+    </button>
+
+    <p style="font-size:10px;color:#888;text-align:center;margin-top:12px;">
+        Payment arrangements will be confirmed with the seller.
+    </p>
+
 </div>
-<div id="cartItems"></div>
-<div class="cart-total"><span>Total</span><strong id="cartTotal">NPR 0</strong></div>
-<button class="btn checkout-btn" id="checkoutButton">PROCEED TO CHECKOUT</button>
-</div>
+
+<!-- CHECKOUT MODAL -->
 
 <div class="modal-overlay" id="checkoutModal">
-<div class="modal">
-<button class="modal-close" id="closeModal"><i class="fa-solid fa-xmark"></i></button>
-<h2>Complete Your Order</h2>
-<form class="checkout-form" id="checkoutForm">
-<input id="customerName" placeholder="Full Name" required>
-<input id="customerPhone" type="tel" placeholder="Phone Number" required>
-<input id="customerEmail" type="email" placeholder="Email Address">
-<textarea id="customerAddress" placeholder="Delivery Address" required></textarea>
-<select id="paymentMethod" required>
-<option value="">Select Payment Method</option>
-<option>Mobile Payment - Contact 9780654543</option>
-<option>Cash on Delivery</option>
-</select>
-<div class="checkout-total"><span>Total</span><strong id="checkoutTotal">NPR 0</strong></div>
-<button class="btn" style="width:100%">CONFIRM ORDER VIA WHATSAPP</button>
-</form>
-</div>
+
+    <div class="modal">
+
+        <button class="modal-close" id="closeModal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2>Complete Your Order</h2>
+
+        <form class="checkout-form" id="checkoutForm">
+
+            <input type="text" id="customerName" placeholder="Full Name" required>
+
+            <input type="tel" id="customerPhone" placeholder="Phone Number" required>
+
+            <input type="email" id="customerEmail" placeholder="Email Address">
+
+            <textarea id="customerAddress" placeholder="Complete Delivery Address" required></textarea>
+
+            <select id="paymentMethod" required>
+
+                <option value="">Select Payment Method</option>
+
+                <option value="Mobile Payment - Contact 9780654543">Mobile Payment</option>
+
+                <option value="Cash on Delivery">Cash on Delivery</option>
+
+            </select>
+
+            <div class="checkout-total">
+
+                <span>Order Total</span>
+
+                <span id="checkoutTotal">NPR 0</span>
+
+            </div>
+
+            <button type="submit" class="btn" style="width:100%;">
+                CONFIRM ORDER VIA WHATSAPP
+            </button>
+
+        </form>
+
+    </div>
+
 </div>
 
-<div class="toast" id="toast"></div>
+<!-- TOAST -->
 
-<button class="scroll-top" id="scrollTop"><i class="fa-solid fa-arrow-up"></i></button>
+<div class="toast" id="toast">
+    Product added to cart!
+</div>
+
+<!-- SCROLL TOP -->
+
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
 
 <script>
 
-/* =====================================================
-   ABR HAIRCARE - FIXED PRODUCT STORE
-   Product images are generated locally as SVG.
-   No broken external product image URLs.
-===================================================== */
+/* =========================================================
+   ABR HAIRCARE JAVASCRIPT
+   ========================================================= */
+
+
+/* -------------------- PRODUCT DATABASE -------------------- */
 
 const products = [
-{id:1,name:"Anti-Dandruff Shampoo",category:"shampoo",price:850,oldPrice:1050,badge:"BESTSELLER",description:"Cleansing shampoo for dandruff-prone scalp.",color:"#78947a"},
-{id:2,name:"Hydrating Moisture Shampoo",category:"shampoo",price:950,oldPrice:1150,badge:"POPULAR",description:"Hydrating cleansing for dry hair.",color:"#a6b8a1"},
-{id:3,name:"Keratin Repair Shampoo",category:"shampoo",price:1100,oldPrice:1350,badge:"REPAIR",description:"Cleansing care for damaged-looking hair.",color:"#b68d65"},
-{id:4,name:"Hair Fall Care Shampoo",category:"shampoo",price:900,oldPrice:1100,badge:"NEW",description:"Gentle cleansing for your hair routine.",color:"#8d9e85"},
-{id:5,name:"Anti-Frizz Smoothing Shampoo",category:"shampoo",price:1050,oldPrice:1250,badge:"POPULAR",description:"Helps improve hair manageability.",color:"#b69a75"},
-{id:6,name:"Clarifying Deep Clean Shampoo",category:"shampoo",price:780,oldPrice:950,badge:"FRESH",description:"For occasional deeper scalp cleansing.",color:"#9cb7ae"},
 
-{id:7,name:"Intense Hydration Conditioner",category:"conditioner",price:900,oldPrice:1100,badge:"BESTSELLER",description:"Softening care for dry hair lengths.",color:"#c4a477"},
-{id:8,name:"Keratin Smooth Conditioner",category:"conditioner",price:1050,oldPrice:1250,badge:"REPAIR",description:"Conditioning care for damaged hair.",color:"#a18a6a"},
-{id:9,name:"Anti-Frizz Daily Conditioner",category:"conditioner",price:850,oldPrice:1000,badge:"DAILY CARE",description:"For softer and more manageable hair.",color:"#8da69a"},
-{id:10,name:"Repair & Restore Conditioner",category:"conditioner",price:1150,oldPrice:1400,badge:"PREMIUM",description:"Rich conditioning for dry hair lengths.",color:"#b58c80"},
+/* SHAMPOOS */
 
-{id:11,name:"Argan Hair Shine Serum",category:"serum",price:750,oldPrice:950,badge:"POPULAR",description:"Finishing serum for beautiful shine.",color:"#c49a45"},
-{id:12,name:"Anti-Frizz Hair Serum",category:"serum",price:850,oldPrice:1050,badge:"BESTSELLER",description:"Helps control the appearance of frizz.",color:"#8b9d80"},
-{id:13,name:"Keratin Smooth Serum",category:"serum",price:950,oldPrice:1150,badge:"NEW",description:"Smooth finishing care for hair lengths.",color:"#b68d65"},
-{id:14,name:"Scalp Care Serum",category:"serum",price:1200,oldPrice:1450,badge:"PREMIUM",description:"Serum designed for a healthy scalp routine.",color:"#a1b6a4"},
+{
+id:1,
+name:"Anti-Dandruff Scalp Shampoo",
+category:"shampoo",
+price:850,
+oldPrice:1050,
+badge:"BESTSELLER",
+description:"Cleansing shampoo for dandruff-prone scalp.",
+image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80"
+},
 
-{id:15,name:"Deep Conditioning Hair Mask",category:"mask",price:1150,oldPrice:1350,badge:"BESTSELLER",description:"Intensive conditioning for dry hair.",color:"#c7a48b"},
-{id:16,name:"Keratin Repair Hair Mask",category:"mask",price:1350,oldPrice:1550,badge:"REPAIR",description:"Rich mask for damaged hair lengths.",color:"#9c806c"},
-{id:17,name:"Coconut Nourishing Hair Mask",category:"mask",price:1050,oldPrice:1250,badge:"NOURISHING",description:"Nourishing conditioning treatment.",color:"#e0cba6"},
-{id:18,name:"Smooth & Silky Hair Mask",category:"mask",price:1250,oldPrice:1450,badge:"POPULAR",description:"For softer and smoother-looking hair.",color:"#b7a1b4"},
+{
+id:2,
+name:"Hydrating Moisture Shampoo",
+category:"shampoo",
+price:950,
+oldPrice:1150,
+badge:"POPULAR",
+description:"Moisture-focused cleansing for dry hair.",
+image:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=600&q=80"
+},
 
-{id:19,name:"Rosemary Hair Oil",category:"oil",price:650,oldPrice:800,badge:"POPULAR",description:"Scalp massage oil for your haircare routine.",color:"#657c4c"},
-{id:20,name:"Pure Coconut Hair Oil",category:"oil",price:550,oldPrice:700,badge:"NATURAL",description:"Traditional nourishing hair oil.",color:"#c8aa72"},
-{id:21,name:"Argan Nourishing Hair Oil",category:"oil",price:950,oldPrice:1150,badge:"PREMIUM",description:"Nourishing oil for dry hair lengths.",color:"#b88a42"},
-{id:22,name:"Castor Hair Oil",category:"oil",price:600,oldPrice:750,badge:"POPULAR",description:"Rich oil for scalp and hair routines.",color:"#71835b"},
-{id:23,name:"Almond Hair Oil",category:"oil",price:700,oldPrice:850,badge:"NOURISHING",description:"Softening oil for hair lengths.",color:"#c6a078"},
-{id:24,name:"Onion Hair Oil",category:"oil",price:750,oldPrice:900,badge:"NEW",description:"Hair oil for a nourishing routine.",color:"#a76d60"},
+{
+id:3,
+name:"Keratin Repair Shampoo",
+category:"shampoo",
+price:1100,
+oldPrice:1350,
+badge:"REPAIR",
+description:"Designed for dry and damaged-looking hair.",
+image:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80"
+},
 
-{id:25,name:"Wooden Hair Comb",category:"accessory",price:350,oldPrice:450,badge:"POPULAR",description:"Natural-looking everyday wooden comb.",color:"#a77b4f"},
-{id:26,name:"Satin Hair Scrunchies",category:"accessory",price:450,oldPrice:550,badge:"TRENDING",description:"Soft hair ties in beautiful colours.",color:"#d7a5a7"},
-{id:27,name:"Hair Claw Clips Set",category:"accessory",price:400,oldPrice:500,badge:"POPULAR",description:"Stylish clips for everyday hairstyles.",color:"#a5a18d"},
-{id:28,name:"Scalp Massage Brush",category:"accessory",price:500,oldPrice:650,badge:"BESTSELLER",description:"Massage brush for scalp care routines.",color:"#8b9e8b"},
-{id:29,name:"Wide Tooth Detangling Comb",category:"accessory",price:300,oldPrice:400,badge:"DAILY ESSENTIAL",description:"Wide-tooth comb for detangling hair.",color:"#b18a61"},
-{id:30,name:"Hair Styling Brush",category:"accessory",price:650,oldPrice:800,badge:"NEW",description:"Practical everyday hair styling brush.",color:"#8a7765"}
+{
+id:4,
+name:"Hair Fall Care Shampoo",
+category:"shampoo",
+price:900,
+oldPrice:1100,
+badge:"NEW",
+description:"A gentle cleansing option for everyday use.",
+image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:5,
+name:"Anti-Frizz Smoothing Shampoo",
+category:"shampoo",
+price:1050,
+oldPrice:1250,
+badge:"POPULAR",
+description:"Helps hair feel smoother and more manageable.",
+image:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:6,
+name:"Clarifying Deep Clean Shampoo",
+category:"shampoo",
+price:780,
+oldPrice:950,
+badge:"FRESH",
+description:"For occasional deeper scalp cleansing.",
+image:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80"
+},
+
+/* CONDITIONERS */
+
+{
+id:7,
+name:"Intense Hydration Conditioner",
+category:"conditioner",
+price:900,
+oldPrice:1100,
+badge:"BESTSELLER",
+description:"Softening conditioner for dry hair lengths.",
+image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:8,
+name:"Keratin Smooth Conditioner",
+category:"conditioner",
+price:1050,
+oldPrice:1250,
+badge:"REPAIR",
+description:"Conditioning care for damaged-looking hair.",
+image:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:9,
+name:"Anti-Frizz Daily Conditioner",
+category:"conditioner",
+price:850,
+oldPrice:1000,
+badge:"DAILY CARE",
+description:"Helps improve softness and manageability.",
+image:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:10,
+name:"Repair & Restore Conditioner",
+category:"conditioner",
+price:1150,
+oldPrice:1400,
+badge:"PREMIUM",
+description:"Rich conditioning for dry hair lengths.",
+image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80"
+},
+
+/* SERUMS */
+
+{
+id:11,
+name:"Argan Hair Shine Serum",
+category:"serum",
+price:750,
+oldPrice:950,
+badge:"POPULAR",
+description:"Lightweight finishing serum for shine.",
+image:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:12,
+name:"Anti-Frizz Hair Serum",
+category:"serum",
+price:850,
+oldPrice:1050,
+badge:"BESTSELLER",
+description:"Helps control the appearance of frizz.",
+image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:13,
+name:"Keratin Smooth Serum",
+category:"serum",
+price:950,
+oldPrice:1150,
+badge:"NEW",
+description:"Smooth finishing care for hair lengths.",
+image:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:14,
+name:"Lightweight Hair Growth Scalp Serum",
+category:"serum",
+price:1200,
+oldPrice:1450,
+badge:"PREMIUM",
+description:"Scalp serum designed for a healthy scalp routine.",
+image:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80"
+},
+
+/* HAIR MASKS */
+
+{
+id:15,
+name:"Deep Conditioning Hair Mask",
+category:"mask",
+price:1150,
+oldPrice:1350,
+badge:"BESTSELLER",
+description:"Intensive conditioning for dry hair.",
+image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:16,
+name:"Keratin Repair Hair Mask",
+category:"mask",
+price:1350,
+oldPrice:1550,
+badge:"REPAIR",
+description:"Rich mask for damaged hair lengths.",
+image:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:17,
+name:"Coconut Nourishing Hair Mask",
+category:"mask",
+price:1050,
+oldPrice:1250,
+badge:"NOURISHING",
+description:"Nourishing conditioning treatment.",
+image:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:18,
+name:"Smooth & Silky Hair Mask",
+category:"mask",
+price:1250,
+oldPrice:1450,
+badge:"POPULAR",
+description:"Helps improve hair softness and smoothness.",
+image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80"
+},
+
+/* HAIR OILS */
+
+{
+id:19,
+name:"Pure Rosemary Hair Oil",
+category:"oil",
+price:650,
+oldPrice:800,
+badge:"POPULAR",
+description:"Scalp massage oil for your haircare routine.",
+image:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:20,
+name:"Cold Pressed Coconut Oil",
+category:"oil",
+price:550,
+oldPrice:700,
+badge:"NATURAL",
+description:"Traditional oil for hair nourishment.",
+image:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:21,
+name:"Argan Nourishing Hair Oil",
+category:"oil",
+price:950,
+oldPrice:1150,
+badge:"PREMIUM",
+description:"Nourishing oil for dry hair lengths.",
+image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:22,
+name:"Castor Hair Oil",
+category:"oil",
+price:600,
+oldPrice:750,
+badge:"POPULAR",
+description:"Thicker oil for a scalp and hair routine.",
+image:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:23,
+name:"Almond Hair Oil",
+category:"oil",
+price:700,
+oldPrice:850,
+badge:"NOURISHING",
+description:"Softening oil for hair lengths.",
+image:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:24,
+name:"Onion Hair Oil",
+category:"oil",
+price:750,
+oldPrice:900,
+badge:"NEW",
+description:"Hair oil for a nourishing routine.",
+image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80"
+},
+
+/* ACCESSORIES */
+
+{
+id:25,
+name:"Premium Wooden Hair Comb",
+category:"accessory",
+price:350,
+oldPrice:450,
+badge:"POPULAR",
+description:"Everyday wooden hair comb.",
+image:"https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:26,
+name:"Satin Hair Scrunchies Set",
+category:"accessory",
+price:450,
+oldPrice:550,
+badge:"TRENDING",
+description:"Soft satin hair ties in assorted colours.",
+image:"https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:27,
+name:"Elegant Hair Claw Clips",
+category:"accessory",
+price:400,
+oldPrice:500,
+badge:"POPULAR",
+description:"Stylish everyday claw clips.",
+image:"https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:28,
+name:"Scalp Massage Brush",
+category:"accessory",
+price:500,
+oldPrice:650,
+badge:"BESTSELLER",
+description:"Massage brush for your scalp care routine.",
+image:"https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:29,
+name:"Wide Tooth Detangling Comb",
+category:"accessory",
+price:300,
+oldPrice:400,
+badge:"DAILY ESSENTIAL",
+description:"Designed to help detangle wet or curly hair.",
+image:"https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=600&q=80"
+},
+
+{
+id:30,
+name:"Hair Styling Brush",
+category:"accessory",
+price:650,
+oldPrice:800,
+badge:"NEW",
+description:"A practical everyday styling brush.",
+image:"https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=600&q=80"
+}
+
 ];
 
+
+/* -------------------- CART DATA -------------------- */
+
 let cart = [];
+
 let currentFilter = "all";
+
 let searchQuery = "";
-let toastTimer;
 
-/* CREATE PRODUCT PACKAGING IMAGE */
 
-function productImage(product) {
-    const category = product.category;
-    const color = product.color;
-    const name = product.name.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+/* -------------------- FORMAT PRICE -------------------- */
 
-    let shape = "";
+function formatPrice(price) {
 
-    if (category === "shampoo") {
-        shape = `
-        <rect x="110" y="105" width="80" height="35" rx="8" fill="#d8d5c9"/>
-        <rect x="120" y="135" width="60" height="20" rx="4" fill="#eee9df"/>
-        <rect x="82" y="150" width="136" height="260" rx="28" fill="${color}"/>
-        <rect x="95" y="170" width="110" height="225" rx="20" fill="#ffffff" opacity=".13"/>
-        <path d="M110 150 L190 150" stroke="#fff" stroke-width="3" opacity=".5"/>
-        <rect x="98" y="235" width="104" height="105" rx="4" fill="#f8f6f0"/>
-        <text x="150" y="270" text-anchor="middle" font-size="15" font-weight="bold" fill="#345b42">ABR</text>
-        <text x="150" y="290" text-anchor="middle" font-size="9" fill="#345b42">HAIRCARE</text>
-        <text x="150" y="310" text-anchor="middle" font-size="9" fill="#555">SHAMPOO</text>
-        <text x="150" y="325" text-anchor="middle" font-size="7" fill="#555">300 ML</text>`;
-    }
-    else if (category === "conditioner") {
-        shape = `
-        <rect x="105" y="95" width="90" height="48" rx="5" fill="#ddd9cf"/>
-        <rect x="115" y="130" width="70" height="25" rx="5" fill="#eee9df"/>
-        <rect x="75" y="150" width="150" height="260" rx="22" fill="${color}"/>
-        <rect x="88" y="168" width="124" height="225" rx="16" fill="#fff" opacity=".12"/>
-        <rect x="91" y="235" width="118" height="110" rx="5" fill="#f8f6f0"/>
-        <text x="150" y="272" text-anchor="middle" font-size="16" font-weight="bold" fill="#345b42">ABR</text>
-        <text x="150" y="293" text-anchor="middle" font-size="9" fill="#345b42">HAIRCARE</text>
-        <text x="150" y="315" text-anchor="middle" font-size="9" fill="#555">CONDITIONER</text>
-        <text x="150" y="330" text-anchor="middle" font-size="7" fill="#555">300 ML</text>`;
-    }
-    else if (category === "serum") {
-        shape = `
-        <rect x="130" y="100" width="40" height="35" rx="5" fill="#d9d5c9"/>
-        <rect x="138" y="75" width="24" height="35" rx="5" fill="#b9aa8a"/>
-        <rect x="110" y="135" width="80" height="275" rx="18" fill="${color}"/>
-        <rect x="120" y="150" width="60" height="245" rx="12" fill="#fff" opacity=".16"/>
-        <rect x="116" y="235" width="68" height="100" rx="4" fill="#f8f6f0"/>
-        <text x="150" y="270" text-anchor="middle" font-size="13" font-weight="bold" fill="#345b42">ABR</text>
-        <text x="150" y="290" text-anchor="middle" font-size="8" fill="#345b42">HAIR SERUM</text>
-        <text x="150" y="310" text-anchor="middle" font-size="7" fill="#555">NOURISHING</text>`;
-    }
-    else if (category === "mask") {
-        shape = `
-        <ellipse cx="150" cy="160" rx="100" ry="20" fill="#b6a88e"/>
-        <rect x="50" y="160" width="200" height="220" rx="35" fill="${color}"/>
-        <ellipse cx="150" cy="165" rx="100" ry="18" fill="#e4d8c4"/>
-        <rect x="65" y="215" width="170" height="110" rx="5" fill="#f8f6f0"/>
-        <text x="150" y="255" text-anchor="middle" font-size="19" font-weight="bold" fill="#345b42">ABR</text>
-        <text x="150" y="278" text-anchor="middle" font-size="10" fill="#345b42">HAIRCARE</text>
-        <text x="150" y="300" text-anchor="middle" font-size="10" fill="#555">HAIR MASK</text>`;
-    }
-    else if (category === "oil") {
-        shape = `
-        <rect x="130" y="75" width="40" height="50" rx="5" fill="#292b24"/>
-        <rect x="140" y="55" width="20" height="25" fill="#292b24"/>
-        <rect x="110" y="120" width="80" height="285" rx="20" fill="${color}"/>
-        <rect x="120" y="135" width="60" height="255" rx="12" fill="#fff" opacity=".15"/>
-        <rect x="115" y="225" width="70" height="110" rx="4" fill="#f8f6f0"/>
-        <text x="150" y="260" text-anchor="middle" font-size="14" font-weight="bold" fill="#345b42">ABR</text>
-        <text x="150" y="280" text-anchor="middle" font-size="8" fill="#345b42">HAIR OIL</text>
-        <text x="150" y="300" text-anchor="middle" font-size="7" fill="#555">NATURAL CARE</text>`;
-    }
-    else {
-        shape = `
-        <rect x="70" y="180" width="160" height="150" rx="20" fill="${color}"/>
-        <path d="M90 195 Q150 110 210 195" stroke="#8c6541" stroke-width="15" fill="none"/>
-        <circle cx="110" cy="255" r="23" fill="#f8f6f0"/>
-        <circle cx="150" cy="255" r="23" fill="#f8f6f0"/>
-        <circle cx="190" cy="255" r="23" fill="#f8f6f0"/>
-        <text x="150" y="365" text-anchor="middle" font-size="17" font-weight="bold" fill="#345b42">ABR</text>
-        <text x="150" y="385" text-anchor="middle" font-size="9" fill="#555">HAIR ACCESSORIES</text>`;
-    }
+    return "NPR " + Number(price).toLocaleString("en-IN");
 
-    const svg = `
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 480">
-    <defs>
-      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#faf8f2"/>
-        <stop offset="100%" stop-color="#e9e6dc"/>
-      </linearGradient>
-      <filter id="shadow">
-        <feGaussianBlur stdDeviation="9"/>
-      </filter>
-    </defs>
-    <rect width="300" height="480" fill="url(#bg)"/>
-    <ellipse cx="150" cy="420" rx="95" ry="15" fill="#777" opacity=".2" filter="url(#shadow)"/>
-    ${shape}
-    <text x="150" y="450" text-anchor="middle" font-family="Arial" font-size="10" fill="#777">${name}</text>
-    </svg>`;
-
-    return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
 }
 
-/* MONEY FORMAT */
 
-function money(amount) {
-    return "NPR " + Number(amount).toLocaleString("en-IN");
-}
-
-/* DISPLAY PRODUCTS */
+/* -------------------- DISPLAY PRODUCTS -------------------- */
 
 function displayProducts() {
-    const list = products.filter(product => {
-        const categoryMatch =
+
+    let filteredProducts = products.filter(function(product) {
+
+        let matchesCategory =
             currentFilter === "all" ||
             product.category === currentFilter;
 
-        const searchMatch =
-            (product.name + " " + product.description)
-            .toLowerCase()
-            .includes(searchQuery.toLowerCase());
+        let matchesSearch =
+            product.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+            product.description.toLowerCase().includes(searchQuery.toLowerCase());
 
-        return categoryMatch && searchMatch;
+        return matchesCategory && matchesSearch;
+
     });
 
-    const grid = document.getElementById("productGrid");
+    let html = "";
 
-    if (!grid) return;
+    if(filteredProducts.length === 0) {
 
-    if (!list.length) {
-        grid.innerHTML = `
-        <div style="grid-column:1/-1;text-align:center;padding:50px">
-            <h3>No products found</h3>
-            <p>Try another search or category.</p>
-        </div>`;
-        return;
+        html = `
+            <div style="grid-column:1/-1;text-align:center;padding:50px;">
+                <i class="fa-solid fa-magnifying-glass"
+                style="font-size:35px;color:#c5a47e;"></i>
+
+                <h3 style="margin-top:15px;">No products found</h3>
+
+                <p style="color:#888;font-size:12px;">
+                    Try searching for something else.
+                </p>
+            </div>
+        `;
+
     }
 
-    grid.innerHTML = list.map(product => `
-    <div class="product-card">
-        <div class="product-image">
-            <span class="product-badge">${product.badge}</span>
+    filteredProducts.forEach(function(product) {
 
-            <button class="wishlist" data-id="${product.id}">
-                <i class="fa-regular fa-heart"></i>
-            </button>
+        html += `
 
-            <img
-                src="${productImage(product)}"
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <span class="product-badge">${product.badge}</span>
+
+                <button class="wishlist-btn" data-id="${product.id}">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <img src="${product.image}"
                 alt="${product.name}"
                 loading="lazy"
-                style="width:100%;height:100%;object-fit:contain"
-            >
-        </div>
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80';">
 
-        <div class="product-info">
-            <span class="product-category">${product.category}</span>
-            <h3>${product.name}</h3>
-            <p>${product.description}</p>
-            <div class="rating">★★★★★</div>
-
-            <div class="price">
-                <strong>${money(product.price)}</strong>
-                <del>${money(product.oldPrice)}</del>
             </div>
 
-            <button class="add-cart" data-id="${product.id}">
-                <i class="fa-solid fa-bag-shopping"></i>
-                ADD TO CART
-            </button>
-        </div>
-    </div>
-    `).join("");
-}
+            <div class="product-info">
 
-/* FILTER BUTTONS */
+                <span class="product-category">
+                    ${product.category}
+                </span>
 
-document.querySelectorAll(".filter-btn").forEach(button => {
-    button.addEventListener("click", () => {
-        currentFilter = button.dataset.filter;
+                <h3>${product.name}</h3>
 
-        document.querySelectorAll(".filter-btn")
-            .forEach(item => item.classList.remove("active"));
+                <p class="product-description">
+                    ${product.description}
+                </p>
 
-        button.classList.add("active");
-        displayProducts();
-    });
-});
-
-/* CATEGORY CARDS */
-
-document.querySelectorAll(".category-card").forEach(card => {
-    card.addEventListener("click", () => {
-        currentFilter = card.dataset.category;
-
-        document.querySelectorAll(".filter-btn")
-            .forEach(button => {
-                button.classList.toggle(
-                    "active",
-                    button.dataset.filter === currentFilter
-                );
-            });
-
-        displayProducts();
-
-        document.getElementById("products")
-            .scrollIntoView({behavior:"smooth"});
-    });
-});
-
-/* SEARCH */
-
-document.getElementById("searchToggle")
-    ?.addEventListener("click", () => {
-        const bar = document.getElementById("searchBar");
-        bar.style.display =
-            bar.style.display === "block" ? "none" : "block";
-
-        document.getElementById("searchInput").focus();
-    });
-
-document.getElementById("searchInput")
-    ?.addEventListener("input", event => {
-        searchQuery = event.target.value;
-        displayProducts();
-    });
-
-/* CART */
-
-function updateCart() {
-    const cartItems = document.getElementById("cartItems");
-    let total = 0;
-    let count = 0;
-
-    if (!cart.length) {
-        cartItems.innerHTML = `
-        <div style="text-align:center;padding:60px 10px">
-            <i class="fa-solid fa-bag-shopping"
-            style="font-size:40px;color:#ccc"></i>
-            <h3>Your cart is empty</h3>
-        </div>`;
-    } else {
-        cartItems.innerHTML = cart.map(product => {
-            total += product.price * product.quantity;
-            count += product.quantity;
-
-            return `
-            <div class="cart-item">
-                <img src="${productImage(product)}" alt="${product.name}">
-
-                <div class="cart-item-info">
-                    <h4>${product.name}</h4>
-                    <p>${money(product.price)}</p>
-
-                    <div class="quantity-control">
-                        <button onclick="changeQty(${product.id},-1)">-</button>
-                        <span>${product.quantity}</span>
-                        <button onclick="changeQty(${product.id},1)">+</button>
-                    </div>
+                <div class="product-rating">
+                    ★★★★★
+                    <span style="color:#888;">(Customer favourite)</span>
                 </div>
 
-                <button class="remove-item"
-                    onclick="removeItem(${product.id})">
-                    <i class="fa-solid fa-trash"></i>
-                </button>
-            </div>`;
-        }).join("");
-    }
+                <div class="product-price">
 
-    document.getElementById("cartCount").textContent = count;
-    document.getElementById("cartTotal").textContent = money(total);
-    document.getElementById("checkoutTotal").textContent = money(total);
+                    <strong>${formatPrice(product.price)}</strong>
+
+                    <del>${formatPrice(product.oldPrice)}</del>
+
+                </div>
+
+                <button class="add-cart" data-id="${product.id}">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                    ADD TO CART
+
+                </button>
+
+            </div>
+
+        </div>
+
+        `;
+
+    });
+
+    $("#productGrid").html(html);
+
 }
 
-document.addEventListener("click", event => {
-    const button = event.target.closest(".add-cart");
-    if (!button) return;
 
-    const id = Number(button.dataset.id);
-    const product = products.find(item => item.id === id);
-    if (!product) return;
+/* -------------------- FILTER BUTTONS -------------------- */
 
-    const existing = cart.find(item => item.id === id);
+$(".filter-btn").on("click",function() {
 
-    if (existing) {
-        existing.quantity++;
-    } else {
-        cart.push({...product, quantity:1});
-    }
+    $(".filter-btn").removeClass("active");
 
-    updateCart();
-    showToast(product.name + " added to cart!");
+    $(this).addClass("active");
+
+    currentFilter = $(this).data("filter");
+
+    displayProducts();
+
 });
 
-function changeQty(id, amount) {
-    const product = cart.find(item => item.id === id);
-    if (!product) return;
 
-    product.quantity += amount;
+/* -------------------- CATEGORY CLICK -------------------- */
 
-    if (product.quantity <= 0) {
-        removeItem(id);
+$(".category-card").on("click",function() {
+
+    currentFilter = $(this).data("category");
+
+    $(".filter-btn").removeClass("active");
+
+    $('.filter-btn[data-filter="' + currentFilter + '"]').addClass("active");
+
+    searchQuery = "";
+
+    $("#searchInput").val("");
+
+    displayProducts();
+
+    $("html,body").animate({
+
+        scrollTop: $("#products").offset().top - 90
+
+    },500);
+
+});
+
+
+/* -------------------- SEARCH -------------------- */
+
+$("#searchToggle").on("click",function() {
+
+    $("#searchBar").slideToggle(250);
+
+    $("#searchInput").focus();
+
+});
+
+
+$("#searchInput").on("input",function() {
+
+    searchQuery = $(this).val();
+
+    displayProducts();
+
+});
+
+
+/* -------------------- ADD TO CART -------------------- */
+
+$(document).on("click",".add-cart",function() {
+
+    let id = Number($(this).data("id"));
+
+    addToCart(id);
+
+});
+
+
+function addToCart(id) {
+
+    let product = products.find(function(p) {
+
+        return p.id === id;
+
+    });
+
+    if(!product) return;
+
+    let existing = cart.find(function(item) {
+
+        return item.id === id;
+
+    });
+
+    if(existing) {
+
+        existing.quantity++;
+
     } else {
-        updateCart();
+
+        cart.push({
+
+            ...product,
+
+            quantity:1
+
+        });
+
     }
-}
 
-function removeItem(id) {
-    cart = cart.filter(item => item.id !== id);
     updateCart();
-    showToast("Product removed.");
+
+    showToast(product.name + " added to cart!");
+
 }
 
-/* OPEN AND CLOSE CART */
 
-function openCart() {
-    document.getElementById("cartSidebar").classList.add("active");
-    document.getElementById("cartOverlay").style.display = "block";
+/* -------------------- UPDATE CART -------------------- */
+
+function updateCart() {
+
+    let totalQuantity = 0;
+
+    let totalAmount = 0;
+
+    let html = "";
+
+    if(cart.length === 0) {
+
+        html = `
+
+            <div style="text-align:center;padding:60px 10px;">
+
+                <i class="fa-solid fa-bag-shopping"
+                style="font-size:45px;color:#ccc;"></i>
+
+                <h3 style="margin-top:15px;">Your cart is empty</h3>
+
+                <p style="font-size:11px;color:#888;">
+                    Explore our haircare collection.
+                </p>
+
+            </div>
+
+        `;
+
+    }
+
+    cart.forEach(function(item) {
+
+        totalQuantity += item.quantity;
+
+        totalAmount += item.price * item.quantity;
+
+        html += `
+
+        <div class="cart-item">
+
+            <img src="${item.image}" alt="${item.name}">
+
+            <div class="cart-item-info">
+
+                <h4>${item.name}</h4>
+
+                <p>${formatPrice(item.price)}</p>
+
+                <div class="quantity-control">
+
+                    <button onclick="changeQuantity(${item.id},-1)">-</button>
+
+                    <span>${item.quantity}</span>
+
+                    <button onclick="changeQuantity(${item.id},1)">+</button>
+
+                </div>
+
+            </div>
+
+            <button class="remove-item"
+            onclick="removeFromCart(${item.id})">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+        `;
+
+    });
+
+    $("#cartItems").html(html);
+
+    $("#cartCount").text(totalQuantity);
+
+    $("#cartTotal").text(formatPrice(totalAmount));
+
+    $("#checkoutTotal").text(formatPrice(totalAmount));
+
 }
+
+
+/* -------------------- CHANGE QUANTITY -------------------- */
+
+function changeQuantity(id,change) {
+
+    let item = cart.find(function(p) {
+
+        return p.id === id;
+
+    });
+
+    if(!item) return;
+
+    item.quantity += change;
+
+    if(item.quantity <= 0) {
+
+        cart = cart.filter(function(p) {
+
+            return p.id !== id;
+
+        });
+
+    }
+
+    updateCart();
+
+}
+
+
+/* -------------------- REMOVE PRODUCT -------------------- */
+
+function removeFromCart(id) {
+
+    cart = cart.filter(function(item) {
+
+        return item.id !== id;
+
+    });
+
+    updateCart();
+
+    showToast("Product removed from cart.");
+
+}
+
+
+/* -------------------- OPEN CART -------------------- */
+
+$("#cartToggle").on("click",function() {
+
+    $("#cartSidebar").addClass("active");
+
+    $("#cartOverlay").fadeIn(200);
+
+});
+
+
+/* -------------------- CLOSE CART -------------------- */
 
 function closeCart() {
-    document.getElementById("cartSidebar").classList.remove("active");
-    document.getElementById("cartOverlay").style.display = "none";
+
+    $("#cartSidebar").removeClass("active");
+
+    $("#cartOverlay").fadeOut(200);
+
 }
 
-document.getElementById("cartToggle")
-    ?.addEventListener("click", openCart);
 
-document.getElementById("closeCart")
-    ?.addEventListener("click", closeCart);
+$("#closeCart").on("click",closeCart);
 
-document.getElementById("cartOverlay")
-    ?.addEventListener("click", closeCart);
+$("#cartOverlay").on("click",closeCart);
 
-/* CHECKOUT */
 
-document.getElementById("checkoutButton")
-    ?.addEventListener("click", () => {
-        if (!cart.length) {
-            showToast("Your cart is empty!");
-            return;
-        }
+/* -------------------- CHECKOUT -------------------- */
 
-        document.getElementById("checkoutModal")
-            .style.display = "flex";
-    });
+$("#checkoutButton").on("click",function() {
 
-document.getElementById("closeModal")
-    ?.addEventListener("click", () => {
-        document.getElementById("checkoutModal")
-            .style.display = "none";
-    });
+    if(cart.length === 0) {
 
-document.getElementById("checkoutModal")
-    ?.addEventListener("click", event => {
-        if (event.target.id === "checkoutModal") {
-            event.currentTarget.style.display = "none";
-        }
-    });
+        showToast("Your shopping cart is empty!");
 
-/* WHATSAPP ORDER */
+        return;
 
-document.getElementById("checkoutForm")
-    ?.addEventListener("submit", event => {
-        event.preventDefault();
-
-        if (!cart.length) return;
-
-        const name = document.getElementById("customerName").value.trim();
-        const phone = document.getElementById("customerPhone").value.trim();
-        const address = document.getElementById("customerAddress").value.trim();
-        const payment = document.getElementById("paymentMethod").value;
-
-        const total = cart.reduce(
-            (sum, item) => sum + item.price * item.quantity, 0
-        );
-
-        const orderItems = cart.map(item =>
-            `${item.name} x ${item.quantity} = ${money(item.price * item.quantity)}`
-        ).join("\n");
-
-        const message =
-            "HELLO ABR HAIRCARE!\n\n" +
-            "NEW ORDER\n\n" +
-            "Customer: " + name + "\n" +
-            "Phone: " + phone + "\n" +
-            "Address: " + address + "\n\n" +
-            "PRODUCTS:\n" + orderItems +
-            "\n\nTOTAL: " + money(total) +
-            "\nPayment: " + payment;
-
-        window.open(
-            "https://wa.me/9779780654543?text=" +
-            encodeURIComponent(message),
-            "_blank"
-        );
-    });
-
-/* WISHLIST */
-
-document.addEventListener("click", event => {
-    const button = event.target.closest(".wishlist");
-    if (!button) return;
-
-    button.classList.toggle("active");
-
-    const icon = button.querySelector("i");
-
-    if (button.classList.contains("active")) {
-        icon.classList.remove("fa-regular");
-        icon.classList.add("fa-solid");
-        showToast("Added to wishlist!");
-    } else {
-        icon.classList.remove("fa-solid");
-        icon.classList.add("fa-regular");
-        showToast("Removed from wishlist!");
     }
+
+    let total = cart.reduce(function(sum,item) {
+
+        return sum + item.price * item.quantity;
+
+    },0);
+
+    $("#checkoutTotal").text(formatPrice(total));
+
+    $("#checkoutModal").css("display","flex");
+
 });
 
-/* MOBILE MENU */
 
-document.getElementById("menuToggle")
-    ?.addEventListener("click", () => {
-        document.querySelector(".nav-links")
-            .classList.toggle("active");
-    });
+/* -------------------- CLOSE CHECKOUT -------------------- */
 
-document.querySelectorAll(".nav-links a").forEach(link => {
-    link.addEventListener("click", () => {
-        document.querySelector(".nav-links")
-            .classList.remove("active");
-    });
+$("#closeModal").on("click",function() {
+
+    $("#checkoutModal").fadeOut(200);
+
 });
 
-/* HAIR CONCERN FILTERS */
 
-document.querySelectorAll(".concern-shop").forEach(button => {
-    button.addEventListener("click", () => {
-        currentFilter = button.dataset.filter;
+$("#checkoutModal").on("click",function(e) {
 
-        document.querySelectorAll(".filter-btn").forEach(item => {
-            item.classList.toggle(
-                "active",
-                item.dataset.filter === currentFilter
-            );
-        });
+    if(e.target === this) {
 
-        displayProducts();
+        $(this).fadeOut(200);
 
-        document.getElementById("products")
-            .scrollIntoView({behavior:"smooth"});
-    });
+    }
+
 });
 
-/* FOOTER FILTER */
 
-document.querySelectorAll("[data-footer-filter]").forEach(link => {
-    link.addEventListener("click", () => {
-        currentFilter = link.dataset.footerFilter;
+/* -------------------- CONFIRM ORDER -------------------- */
 
-        document.querySelectorAll(".filter-btn").forEach(item => {
-            item.classList.toggle(
-                "active",
-                item.dataset.filter === currentFilter
-            );
-        });
+$("#checkoutForm").on("submit",function(e) {
 
-        displayProducts();
-    });
+    e.preventDefault();
+
+    if(cart.length === 0) return;
+
+    let name = $("#customerName").val().trim();
+
+    let phone = $("#customerPhone").val().trim();
+
+    let email = $("#customerEmail").val().trim();
+
+    let address = $("#customerAddress").val().trim();
+
+    let payment = $("#paymentMethod").val();
+
+    if(!name || !phone || !address || !payment) {
+
+        showToast("Please complete all required fields.");
+
+        return;
+
+    }
+
+    let total = cart.reduce(function(sum,item) {
+
+        return sum + item.price * item.quantity;
+
+    },0);
+
+    let orderDetails = cart.map(function(item) {
+
+        return item.name +
+        " x " + item.quantity +
+        " = " + formatPrice(item.price * item.quantity);
+
+    }).join("\n");
+
+    let message =
+
+        "HELLO ABR HAIRCARE!\n\n" +
+
+        "NEW ORDER\n\n" +
+
+        "Customer: " + name + "\n" +
+
+        "Phone: " + phone + "\n" +
+
+        "Email: " + email + "\n" +
+
+        "Address: " + address + "\n\n" +
+
+        "PRODUCTS:\n" +
+
+        orderDetails + "\n\n" +
+
+        "TOTAL: " + formatPrice(total) + "\n\n" +
+
+        "Payment Method: " + payment + "\n\n" +
+
+        "Please confirm my order.";
+
+    let whatsappURL =
+
+        "https://wa.me/9779780654543?text=" +
+
+        encodeURIComponent(message);
+
+    window.open(whatsappURL,"_blank");
+
 });
 
-/* NEWSLETTER */
 
-document.getElementById("newsletterForm")
-    ?.addEventListener("submit", event => {
-        event.preventDefault();
-        showToast("Thank you for subscribing!");
-        event.target.reset();
-    });
+/* -------------------- WISHLIST -------------------- */
 
-/* CONTACT FORM */
+$(document).on("click",".wishlist-btn",function() {
 
-document.getElementById("contactForm")
-    ?.addEventListener("submit", event => {
-        event.preventDefault();
+    $(this).toggleClass("active");
 
-        const message =
-            "Hello ABR Haircare!\n\n" +
-            "Name: " + document.getElementById("contactName").value + "\n" +
-            "Email: " + document.getElementById("contactEmail").value + "\n" +
-            "Phone: " + document.getElementById("contactPhone").value + "\n" +
-            "Message: " + document.getElementById("contactMessage").value;
+    let icon = $(this).find("i");
 
-        window.open(
-            "https://wa.me/9779780654543?text=" +
-            encodeURIComponent(message),
-            "_blank"
-        );
-    });
+    if($(this).hasClass("active")) {
 
-/* COPY PAYMENT NUMBER */
+        icon.removeClass("fa-regular").addClass("fa-solid");
 
-document.getElementById("copyPayment")
-    ?.addEventListener("click", async () => {
-        try {
-            await navigator.clipboard.writeText("9780654543");
+        showToast("Added to your wishlist!");
+
+    } else {
+
+        icon.removeClass("fa-solid").addClass("fa-regular");
+
+        showToast("Removed from wishlist!");
+
+    }
+
+});
+
+
+/* -------------------- MOBILE MENU -------------------- */
+
+$("#menuToggle").on("click",function() {
+
+    $(".nav-links").toggleClass("active");
+
+});
+
+
+$(".nav-links a").on("click",function() {
+
+    $(".nav-links").removeClass("active");
+
+});
+
+
+/* -------------------- CONCERN FILTER -------------------- */
+
+$(".concern-shop").on("click",function() {
+
+    let category = $(this).closest(".concern-card").data("filter-concern");
+
+    currentFilter = category;
+
+    $(".filter-btn").removeClass("active");
+
+    $('.filter-btn[data-filter="' + category + '"]').addClass("active");
+
+    displayProducts();
+
+    $("html,body").animate({
+
+        scrollTop: $("#products").offset().top - 90
+
+    },500);
+
+});
+
+
+/* -------------------- FOOTER FILTER -------------------- */
+
+$("[data-footer-filter]").on("click",function() {
+
+    let category = $(this).data("footer-filter");
+
+    currentFilter = category;
+
+    $(".filter-btn").removeClass("active");
+
+    $('.filter-btn[data-filter="' + category + '"]').addClass("active");
+
+    displayProducts();
+
+});
+
+
+/* -------------------- NEWSLETTER -------------------- */
+
+$("#newsletterForm").on("submit",function(e) {
+
+    e.preventDefault();
+
+    let email = $(this).find("input").val();
+
+    showToast("Thank you for subscribing!");
+
+    $(this).trigger("reset");
+
+});
+
+
+/* -------------------- CONTACT FORM -------------------- */
+
+$("#contactForm").on("submit",function(e) {
+
+    e.preventDefault();
+
+    let name = $("#contactName").val();
+
+    let email = $("#contactEmail").val();
+
+    let phone = $("#contactPhone").val();
+
+    let message = $("#contactMessage").val();
+
+    let text =
+
+        "Hello ABR Haircare!\n\n" +
+
+        "CONTACT MESSAGE\n\n" +
+
+        "Name: " + name + "\n" +
+
+        "Email: " + email + "\n" +
+
+        "Phone: " + phone + "\n\n" +
+
+        "Message: " + message;
+
+    let url =
+
+        "https://wa.me/9779780654543?text=" +
+
+        encodeURIComponent(text);
+
+    window.open(url,"_blank");
+
+});
+
+
+/* -------------------- COPY PAYMENT NUMBER -------------------- */
+
+$("#copyPayment").on("click",function() {
+
+    let number = "9780654543";
+
+    if(navigator.clipboard && window.isSecureContext) {
+
+        navigator.clipboard.writeText(number).then(function() {
+
             showToast("Payment number copied!");
-        } catch (error) {
-            showToast("Payment number: 9780654543");
-        }
-    });
 
-/* TOAST */
+        }).catch(function() {
+
+            showToast("Please copy 9780654543 manually.");
+
+        });
+
+    } else {
+
+        showToast("Payment number: " + number);
+
+    }
+
+});
+
+
+/* -------------------- TOAST MESSAGE -------------------- */
+
+let toastTimer;
 
 function showToast(message) {
-    const toast = document.getElementById("toast");
-    if (!toast) return;
 
     clearTimeout(toastTimer);
-    toast.textContent = message;
-    toast.classList.add("show");
 
-    toastTimer = setTimeout(() => {
-        toast.classList.remove("show");
-    }, 2500);
+    $("#toast").text(message).addClass("show");
+
+    toastTimer = setTimeout(function() {
+
+        $("#toast").removeClass("show");
+
+    },2500);
+
 }
 
-/* SCROLL TO TOP */
 
-window.addEventListener("scroll", () => {
-    const button = document.getElementById("scrollTop");
-    if (!button) return;
+/* -------------------- SCROLL TO TOP -------------------- */
 
-    button.style.display =
-        window.scrollY > 400 ? "block" : "none";
+$(window).on("scroll",function() {
+
+    if($(this).scrollTop() > 400) {
+
+        $("#scrollTop").fadeIn();
+
+    } else {
+
+        $("#scrollTop").fadeOut();
+
+    }
+
 });
 
-document.getElementById("scrollTop")
-    ?.addEventListener("click", () => {
-        window.scrollTo({top:0, behavior:"smooth"});
-    });
 
-/* INITIALIZE */
+$("#scrollTop").on("click",function() {
 
-document.addEventListener("DOMContentLoaded", () => {
+    $("html,body").animate({
+
+        scrollTop:0
+
+    },600);
+
+});
+
+
+/* -------------------- INITIALIZE -------------------- */
+
+$(document).ready(function() {
+
     displayProducts();
+
     updateCart();
-    console.log("ABR HAIRCARE STORE READY");
+
+    console.log("ABR Haircare Website Successfully Loaded!");
+
 });
 
 
